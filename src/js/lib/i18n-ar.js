@@ -1,5 +1,6 @@
 // Arabic translations: same keys as i18n-en.js (Portuguese base text), Arabic values.
 export const AR = {
+  'Volume indisponível nesta TV': 'التحكم بمستوى الصوت غير متاح على هذا التلفزيون',
   'Página anterior': 'الصفحة السابقة',
   'Automático · direto primeiro': 'تلقائي · تشغيل مباشر أولاً',
   'Rebufferizações': 'مرات إعادة التخزين ومدتها',
@@ -66,7 +67,7 @@ export const AR = {
   "Esse título ainda não tem página no Stremio.": "لا توجد صفحة لهذا العنوان في Stremio بعد.",
   "Não foi possível carregar este perfil.": "تعذّر تحميل هذا الملف الشخصي.",
   'Controle pelo celular': 'التحكم بالهاتف',
-  'O controle pelo celular não está rodando. Feche o app e abra de novo pelo TizenBrew.': 'التحكم بالهاتف لا يعمل. أغلق التطبيق وافتحه مرة أخرى من TizenBrew.',
+  'O controle pelo celular não está rodando. Feche o app e abra de novo no webOS.': 'التحكم بالهاتف لا يعمل. أغلق التطبيق وافتحه مرة أخرى من webOS.',
   'Aponte a câmera do celular para o código': 'وجّه كاميرا الهاتف نحو الرمز',
   'Ou abra no navegador do celular (mesmo Wi-Fi):': 'أو افتح هذا العنوان في متصفح الهاتف (نفس شبكة Wi-Fi):',
   'PIN: {pin}': 'الرمز السري: {pin}',
@@ -1031,8 +1032,8 @@ export const AR = {
   "Mostra as últimas buscas na tela de busca": "يعرض آخر عمليات البحث في شاشة البحث",
   "No fim deste vídeo": "في نهاية هالفيديو",
   "Novo PIN (4 a 8 números)": "رقم سري جديد (من 4 إلى 8 أرقام)",
-  "Não funciona: o serviço da TV não respondeu. Feche o app e abra de novo pelo TizenBrew.": "ما يشتغل: خدمة التلفزيون ما ردّت. سكّر التطبيق وافتحه من TizenBrew من جديد.",
-  "O player da Samsung (AVPlay) não carregou nesta TV, então o app usa o do navegador e não consegue trocar o áudio. Feche o app e abra de novo pelo TizenBrew; se continuar, avise.": "مشغّل سامسونج (AVPlay) ما اشتغل في هالتلفزيون، فالتطبيق يستخدم مشغّل المتصفح وما يقدر يغيّر الصوت. سكّر التطبيق وافتحه من TizenBrew من جديد، وإذا استمر قول لنا.",
+  "Não funciona: o serviço da TV não respondeu. Feche o app e abra de novo no webOS.": "ما يشتغل: خدمة التلفزيون ما ردّت. سكّر التطبيق وافتحه من webOS من جديد.",
+  "O player da Samsung (AVPlay) não carregou nesta TV, então o app usa o do navegador e não consegue trocar o áudio. Feche o app e abra de novo no webOS; se continuar, avise.": "مشغّل سامسونج (AVPlay) ما اشتغل في هالتلفزيون، فالتطبيق يستخدم مشغّل المتصفح وما يقدر يغيّر الصوت. سكّر التطبيق وافتحه من webOS من جديد، وإذا استمر قول لنا.",
   "O vídeo para em {n} minutos": "الفيديو بيوقف بعد {n} دقيقة",
   "O vídeo para no fim deste episódio": "الفيديو بيوقف في نهاية هالحلقة",
   "Ou abra": "أو افتح",

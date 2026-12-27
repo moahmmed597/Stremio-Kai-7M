@@ -1,5 +1,6 @@
 // Traduções para inglês. Chave = texto original em português.
 export const EN = {
+  'Volume indisponível nesta TV': 'Volume control unavailable on this TV',
   'Página anterior': 'Previous page',
   'Automático · direto primeiro': 'Auto · direct first',
   'Rebufferizações': 'Rebuffers and total wait',
@@ -66,7 +67,7 @@ export const EN = {
   "Esse título ainda não tem página no Stremio.": "This title doesn't have a Stremio page yet.",
   "Não foi possível carregar este perfil.": "Couldn't load this profile.",
   'Controle pelo celular': 'Phone remote',
-  'O controle pelo celular não está rodando. Feche o app e abra de novo pelo TizenBrew.': "The phone remote isn't running. Close the app and open it again from TizenBrew.",
+  'O controle pelo celular não está rodando. Feche o app e abra de novo no webOS.': "The phone remote isn't running. Close the app and open it again from webOS.",
   'Aponte a câmera do celular para o código': "Point your phone's camera at the code",
   'Ou abra no navegador do celular (mesmo Wi-Fi):': "Or open this in your phone's browser (same Wi-Fi):",
   'PIN: {pin}': 'PIN: {pin}',
@@ -1031,8 +1032,8 @@ export const EN = {
   "Mostra as últimas buscas na tela de busca": "Shows your last searches on the search screen",
   "No fim deste vídeo": "At the end of this video",
   "Novo PIN (4 a 8 números)": "New PIN (4 to 8 digits)",
-  "Não funciona: o serviço da TV não respondeu. Feche o app e abra de novo pelo TizenBrew.": "Not working: the TV service did not answer. Close the app and open it again from TizenBrew.",
-  "O player da Samsung (AVPlay) não carregou nesta TV, então o app usa o do navegador e não consegue trocar o áudio. Feche o app e abra de novo pelo TizenBrew; se continuar, avise.": "The Samsung player (AVPlay) did not load on this TV, so the app uses the browser one and cannot switch audio. Close the app and open it again from TizenBrew; if it stays like this, let us know.",
+  "Não funciona: o serviço da TV não respondeu. Feche o app e abra de novo no webOS.": "Not working: the TV service did not answer. Close the app and open it again from webOS.",
+  "O player da Samsung (AVPlay) não carregou nesta TV, então o app usa o do navegador e não consegue trocar o áudio. Feche o app e abra de novo no webOS; se continuar, avise.": "The Samsung player (AVPlay) did not load on this TV, so the app uses the browser one and cannot switch audio. Close the app and open it again from webOS; if it stays like this, let us know.",
   "O vídeo para em {n} minutos": "The video stops in {n} minutes",
   "O vídeo para no fim deste episódio": "The video stops at the end of this episode",
   "Ou abra": "Or open",

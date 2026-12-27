@@ -1,4 +1,4 @@
-// Phone remote: a TizenBrew service (Node.js 4 on the TV, so plain ES5).
+// Phone remote: packaged webOS service.
 // - Serves the remote page to phones on the same Wi-Fi at http://<TV IP>:8095
 // - Phones send key presses and text, guarded by a 4-digit PIN shown in the app's Settings.
 // - The app on the TV long-polls /api/events from 127.0.0.1 and replays them as remote keys.
@@ -162,13 +162,7 @@ var backupBlob = null;
 var restoreBlob = null;
 function backupFiles() {
   var path = require('path');
-  var dirs = [
-    process.env.HOME,
-    '/opt/usr/home/owner/apps_rw/St7MSmsung/data',
-    '/home/owner/apps_rw/St7MSmsung/data',
-    '/home/owner',
-    '/opt/usr/home/owner'
-  ].filter(function (d, i, a) { return d && a.indexOf(d) === i; });
+  var dirs = ['/media/internal'];
   return dirs.map(function (d) { return path.join(d, '.stremio7m-backup.json'); });
 }
 // The copy before is kept too (".prev"), so one bad save can never wipe a good backup.
@@ -467,7 +461,7 @@ function usbMountDirs() {
   var path = require('path');
   var out = [];
   var add = function (p) { if (p && out.indexOf(p) < 0) out.push(p); };
-  // 1) Parse /proc/mounts to discover real USB mount points on any Samsung Tizen version.
+  // 1) Parse /proc/mounts to discover real USB mount points visible inside the webOS service jail.
   try {
     var lines = fs.readFileSync('/proc/mounts', 'utf8').split('\n');
     for (var m = 0; m < lines.length; m++) {
@@ -476,13 +470,10 @@ function usbMountDirs() {
       var dev = parts[0];
       var mp = parts[1].replace(/\\040/g, ' ');
       var fstype = parts[2].toLowerCase();
-      if (/^\/dev\/sd[a-z]/i.test(dev) || /usb/i.test(mp) || fstype === 'exfat' || fstype === 'vfat' || fstype === 'ntfs' || fstype === 'fuseblk') {
-        if (/^\/(opt\/usr\/media|opt\/storage|dtv\/usb|mnt|media|run\/media)/i.test(mp)) add(mp);
-      }
+      if (/^\/(?:tmp|media|mnt)\/usb\//i.test(mp)) add(mp);
     }
   } catch (eM) {}
-  // 2) Scan known Samsung Tizen USB parent folders as well.
-  var roots = ['/opt/usr/media/USB', '/opt/storage/usb', '/dtv/usb', '/mnt/usb', '/media'];
+  var roots = ['/tmp/usb', '/media/usb'];
   for (var i = 0; i < roots.length; i++) {
     try {
       var list = fs.readdirSync(roots[i]);
@@ -498,34 +489,7 @@ function usbMountDirs() {
 }
 
 function internalCacheDirs() {
-  var path = require('path');
-  var baseDir = typeof __dirname === 'string' && __dirname && __dirname !== '.' ? __dirname : '';
-  var cwd = '';
-  try { cwd = process.cwd(); } catch (e) {}
-  var list = [
-    // Samsung Tizen sandbox-writable app data directories (allowed without extra privileges).
-    '/opt/usr/home/owner/apps_rw/St7MSmsung/data',
-    '/home/owner/apps_rw/St7MSmsung/data',
-    '/opt/usr/home/owner/apps_rw/St7MSmsung/shared/data',
-    '/home/owner/apps_rw/St7MSmsung/shared/data',
-    '/opt/usr/apps/St7MSmsung/data',
-    baseDir ? path.resolve(baseDir, '../data') : '',
-    baseDir ? path.resolve(baseDir, '../../data') : '',
-    baseDir ? path.resolve(baseDir, '../shared/data') : '',
-    cwd ? path.resolve(cwd, 'data') : '',
-    cwd ? path.resolve(cwd, '../data') : '',
-    cwd,
-    process.env.HOME,
-    '/home/owner',
-    '/opt/usr/home/owner',
-    '/tmp',
-    os.tmpdir && os.tmpdir()
-  ];
-  var out = [];
-  for (var i = 0; i < list.length; i++) {
-    if (list[i] && out.indexOf(list[i]) < 0) out.push(list[i]);
-  }
-  return out;
+  return ['/media/internal'];
 }
 
 function cacheFileCandidates(useUsb) {
@@ -1495,54 +1459,6 @@ function remotePage() {
 }
 
 // Volume: the app can't change it itself, so it presses the TV's own volume keys through
-// Samsung's remote-control API (the one phone remote apps use), on this TV only. The first time,
-// the TV may ask to allow "Stremio Kai Remote".
-var tvWs = null;
-var tvQueue = [];
-function tvKey(keyName, cb) {
-  var WebSocket;
-  try {
-    WebSocket = require('ws');
-  } catch (e) {
-    return cb('no websocket module');
-  }
-  var msg = JSON.stringify({
-    method: 'ms.remote.control',
-    params: { Cmd: 'Click', DataOfCmd: keyName, Option: 'false', TypeOfRemote: 'SendRemoteKey' }
-  });
-  if (tvWs && tvWs.readyState === 1) {
-    tvWs.send(msg);
-    return cb(null);
-  }
-  tvQueue.push({ msg: msg, cb: cb });
-  if (tvWs) return;
-  var name = new Buffer('Stremio Kai Remote').toString('base64');
-  tvWs = new WebSocket('ws://127.0.0.1:8001/api/v2/channels/samsung.remote.control?name=' + name);
-  var flush = function (err) {
-    var q = tvQueue;
-    tvQueue = [];
-    q.forEach(function (item) {
-      if (!err && tvWs && tvWs.readyState === 1) tvWs.send(item.msg);
-      item.cb(err);
-    });
-  };
-  tvWs.on('message', function (data) {
-    // The TV answers ms.channel.connect once the connection is allowed.
-    if (String(data).indexOf('ms.channel.connect') >= 0) flush(null);
-    else if (String(data).indexOf('ms.channel.unauthorized') >= 0) flush('not allowed on the TV');
-  });
-  tvWs.on('error', function () {
-    tvWs = null;
-    flush('TV remote API unreachable');
-  });
-  tvWs.on('close', function () {
-    tvWs = null;
-  });
-  setTimeout(function () {
-    if (tvQueue.length) flush('waiting for the TV to allow the remote');
-  }, 15000);
-}
-
 var server = http.createServer(function (req, res) {
   try {
     handle(req, res);
@@ -1716,6 +1632,12 @@ function handle(req, res) {
       sObj.fd = opened.fd;
       sObj.file = opened.file;
       sObj.storage = opened.storage;
+      // Never commit a requested USB-sized buffer to the TV's internal flash.
+      if (opened.storage !== 'usb' && opened.storage !== 'ram') {
+        sObj.numSlots = Math.min(sObj.numSlots, Math.floor(128 * 1048576 / CACHE_CHUNK));
+        sObj.backSlots = Math.floor(sObj.numSlots / 4);
+        sObj.aheadSlots = sObj.numSlots - sObj.backSlots - 2;
+      }
       if (opened.storage === 'ram') {
         // Cap service-side RAM ring buffer at 80 MB (320 x 256 KB slots) to stay safe on TVs.
         var ramSlots = Math.min(sObj.numSlots, 320);
@@ -1936,11 +1858,9 @@ function handle(req, res) {
   }
   if (url.pathname === '/api/volume' && req.method === 'POST') {
     if (q.pin !== PIN) return send(res, 401, { ok: false });
-    var keyName = { up: 'KEY_VOLUP', down: 'KEY_VOLDOWN', mute: 'KEY_MUTE' }[q.dir];
-    if (!keyName) return send(res, 400, { ok: false });
-    return tvKey(keyName, function (err) {
-      send(res, err ? 502 : 200, { ok: !err, error: err || undefined });
-    });
+    if (!/^(up|down|mute|unmute)$/.test(q.dir)) return send(res, 400, { ok: false });
+    push({ type: 'volume', action: q.dir });
+    return send(res, 200, { ok: true });
   }
   if (url.pathname === '/api/text' && req.method === 'POST') {
     if (q.pin !== PIN) return send(res, 401, { ok: false });
@@ -1957,55 +1877,10 @@ var tries = 0;
 server.on('error', function () {
   if (++tries < 12) setTimeout(function () { server.listen(PORT, '0.0.0.0'); }, 5000);
 });
-// TizenBrew runs this file from the newest release tag, which can be older than the app (the app always
-// loads the newest commit). So, once, the newest copy on GitHub is fetched; when it is a newer version it
-// runs instead of this one. Offline or same version: this copy starts.
-function startHere() { server.listen(PORT, '0.0.0.0'); }
-(function selfUpdate() {
-  try { require('https'); } catch (e) { return startHere(); }
-  if (global.__KAI_SVC_CHILD) return startHere();
-  var https = require('https');
-  var done = false;
-  function finish(code) {
-    if (done) return;
-    done = true;
-    var m = code && /var SERVICE_VERSION = (\d+);/.exec(code);
-    if (m && Number(m[1]) > SERVICE_VERSION && code.indexOf('REMOTE_PAGE') >= 0) {
-      try {
-        global.__KAI_SVC_CHILD = true;
-        new Function('require', 'module', 'exports', '__dirname', code)(require, { exports: {} }, {}, typeof __dirname === 'string' ? __dirname : '.');
-        console.log('Stremio 7M service updated to v' + m[1]);
-        return;
-      } catch (e) {
-        console.log('Newer service failed: ' + e.message);
-      }
-    }
-    startHere();
-  }
-  // Old Node on the TV: https.get(options, callback) only (no url + options form).
-  function get(url, cb) {
-    try {
-      var o = require('url').parse(url);
-      var r = https.get({ hostname: o.hostname, path: o.path, port: 443, headers: { 'User-Agent': 'stremio-7m-tizen', Accept: 'application/vnd.github.sha' } }, function (res) {
-        var body = '';
-        res.setEncoding('utf8');
-        res.on('data', function (c) { body += c; });
-        res.on('end', function () { cb(res.statusCode === 200 ? body : null); });
-      });
-      r.on('error', function () { cb(null); });
-      r.setTimeout(6000, function () { r.abort(); });
-    } catch (e) {
-      cb(null);
-    }
-  }
-  setTimeout(function () { finish(null); }, 15000);
-  try {
-    get('https://api.github.com/repos/moahmmed597/Stremio-Kai-7M/commits/main', function (sha) {
-      sha = String(sha || '').replace(/\s/g, '');
-      if (!/^[0-9a-f]{40}$/.test(sha)) return finish(null);
-      get('https://cdn.jsdelivr.net/gh/moahmmed597/Stremio-Kai-7M@' + sha + '/dist/remote-service.js', finish);
-    });
-  } catch (e) {
-    finish(null);
-  }
-})();
+// A Luna subscription keeps the packaged helper alive while the TV app is open.
+var Service = require('webos-service');
+var service = new Service('com.stremio.sevenm.service');
+service.register('connect', function (message) {
+  message.respond({ returnValue: true, subscribed: !!message.isSubscription, port: PORT });
+});
+server.listen(PORT, '0.0.0.0');

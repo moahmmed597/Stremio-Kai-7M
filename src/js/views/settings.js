@@ -22,8 +22,6 @@ import * as phone from '../lib/phone.js';
 import * as backup from '../lib/backup.js';
 import * as theme from '../lib/theme.js';
 import * as tracker from '../api/tracker.js';
-import * as avvideo from '../lib/avvideo.js';
-import { isAndroid } from '../lib/platform.js';
 import * as skip from '../api/skip.js';
 import { openTrackLink } from './trackLink.js';
 import { openDeviceLink } from './deviceLink.js';
@@ -548,7 +546,7 @@ export function SettingsView() {
           direct: t('Funciona (direto)'),
           tv: t('Funciona (pelo serviço da TV)'),
           pc: t('Funciona (pelo servidor do PC)'),
-          none: t('Não funciona: o serviço da TV não respondeu. Feche o app e abra de novo pelo TizenBrew.'),
+          none: t('Não funciona: o serviço da TV não respondeu. Feche o app e abra de novo no webOS.'),
         }[how];
         v.textContent = how === 'none' ? '✕' : '✓';
         toast(msg, 8000);
@@ -1224,7 +1222,7 @@ export function SettingsView() {
       phone.info().then((i) => {
         clear(phoneBox);
         if (!i) {
-          phoneBox.appendChild(h('div.phone-sub', { text: t('O controle pelo celular não está rodando. Feche o app e abra de novo pelo TizenBrew.') }));
+          phoneBox.appendChild(h('div.phone-sub', { text: t('O controle pelo celular não está rodando. Feche o app e abra de novo no webOS.') }));
           return;
         }
         phoneBox.appendChild(h('img.phone-qr', { src: phone.qrImage(i.url, 300), alt: '' }));
@@ -1583,7 +1581,7 @@ export function SettingsView() {
       );
       const audName = (AUDIO_LANGS.find((x) => JSON.stringify(x.value) === JSON.stringify(s.audioLangs)) || AUDIO_LANGS[0]).label;
       body.appendChild(
-        row(t('Áudio preferido (filmes e séries)'), avvideo.available() && s.playerEngine !== 'html5' ? t('Original mantém o idioma real do filme (coreano, japonês, inglês...)') : t('Precisa do servidor do PC para ler as faixas'), t(audName), () =>
+        row(t('Áudio preferido (filmes e séries)'), t('Original mantém o idioma real do filme (coreano, japonês, inglês...)'), t(audName), () =>
           menu(t('Áudio preferido (filmes e séries)'), AUDIO_LANGS.map((x) => ({ label: t(x.label), value: x.value, checked: x.label === audName })), {
             onPick: (v) => {
               store.saveSettings({ audioLangs: v });
@@ -1654,27 +1652,6 @@ export function SettingsView() {
         const unCur = UN.find((x) => x.id === (+s.upNextSeconds || 10)) || UN[1];
         choose(t('Contagem regressiva'), t('Quanto tempo o aviso do próximo episódio espera'), UN, 'upNextSeconds', unCur.id, unCur.label);
       }
-      // Android TV has no Samsung player: the browser's is the only one there.
-      if (!isAndroid())
-        choose(
-          t('Player de vídeo'),
-          t('O player da Samsung troca a faixa de áudio; o do navegador é o antigo'),
-          [
-            { id: 'auto', label: avvideo.available() ? t('Samsung (AVPlay)') : t('Samsung (AVPlay) · indisponível nesta TV') },
-            { id: 'html5', label: t('Navegador (HTML5)') },
-          ],
-          'playerEngine',
-          s.playerEngine === 'html5' ? 'html5' : 'auto',
-          s.playerEngine === 'html5' ? t('Navegador (HTML5)') : avvideo.available() ? t('Samsung (AVPlay)') : t('Samsung (AVPlay) · indisponível nesta TV')
-        );
-      // Tells the user plainly when the Samsung player could not be loaded (audio can't switch then).
-      if (s.playerEngine !== 'html5' && !avvideo.available() && !isAndroid())
-        body.appendChild(
-          h('div.hint.warn-hint', {
-            text: t('O player da Samsung (AVPlay) não carregou nesta TV, então o app usa o do navegador e não consegue trocar o áudio. Feche o app e abra de novo pelo TizenBrew; se continuar, avise.'),
-          })
-        );
-
       const CACHE_OPTS = [
         { id: -1, label: t('Automático · direto primeiro') },
         { id: 0, label: t('Desligado') },

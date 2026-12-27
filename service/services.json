@@ -1,0 +1,10 @@
+{
+  "id": "com.stremio.sevenm.service",
+  "description": "Stremio 7M playback and phone remote",
+  "services": [
+    {
+      "name": "com.stremio.sevenm.service",
+      "description": "Local media helper"
+    }
+  ]
+}

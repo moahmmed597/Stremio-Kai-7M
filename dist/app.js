@@ -66,9 +66,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }) : target, mod);
   };
 
-  // node_modules/core-js/internals/global-this.js
+  // ../../node_modules/core-js/internals/global-this.js
   var require_global_this = __commonJS({
-    "node_modules/core-js/internals/global-this.js": function node_modules_coreJs_internals_globalThisJs(exports, module) {
+    "../../node_modules/core-js/internals/global-this.js": function __node_modules_coreJs_internals_globalThisJs(exports, module) {
       "use strict";
 
       var check3 = function check3(it) {
@@ -87,9 +87,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/fails.js
+  // ../../node_modules/core-js/internals/fails.js
   var require_fails = __commonJS({
-    "node_modules/core-js/internals/fails.js": function node_modules_coreJs_internals_failsJs(exports, module) {
+    "../../node_modules/core-js/internals/fails.js": function __node_modules_coreJs_internals_failsJs(exports, module) {
       "use strict";
 
       module.exports = function (exec) {
@@ -102,9 +102,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/descriptors.js
+  // ../../node_modules/core-js/internals/descriptors.js
   var require_descriptors = __commonJS({
-    "node_modules/core-js/internals/descriptors.js": function node_modules_coreJs_internals_descriptorsJs(exports, module) {
+    "../../node_modules/core-js/internals/descriptors.js": function __node_modules_coreJs_internals_descriptorsJs(exports, module) {
       "use strict";
 
       var fails = require_fails();
@@ -118,9 +118,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/function-bind-native.js
+  // ../../node_modules/core-js/internals/function-bind-native.js
   var require_function_bind_native = __commonJS({
-    "node_modules/core-js/internals/function-bind-native.js": function node_modules_coreJs_internals_functionBindNativeJs(exports, module) {
+    "../../node_modules/core-js/internals/function-bind-native.js": function __node_modules_coreJs_internals_functionBindNativeJs(exports, module) {
       "use strict";
 
       var fails = require_fails();
@@ -131,9 +131,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/function-call.js
+  // ../../node_modules/core-js/internals/function-call.js
   var require_function_call = __commonJS({
-    "node_modules/core-js/internals/function-call.js": function node_modules_coreJs_internals_functionCallJs(exports, module) {
+    "../../node_modules/core-js/internals/function-call.js": function __node_modules_coreJs_internals_functionCallJs(exports, module) {
       "use strict";
 
       var NATIVE_BIND = require_function_bind_native();
@@ -144,9 +144,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/object-property-is-enumerable.js
+  // ../../node_modules/core-js/internals/object-property-is-enumerable.js
   var require_object_property_is_enumerable = __commonJS({
-    "node_modules/core-js/internals/object-property-is-enumerable.js": function node_modules_coreJs_internals_objectPropertyIsEnumerableJs(exports) {
+    "../../node_modules/core-js/internals/object-property-is-enumerable.js": function __node_modules_coreJs_internals_objectPropertyIsEnumerableJs(exports) {
       "use strict";
 
       var $propertyIsEnumerable = {}.propertyIsEnumerable;
@@ -161,9 +161,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/create-property-descriptor.js
+  // ../../node_modules/core-js/internals/create-property-descriptor.js
   var require_create_property_descriptor = __commonJS({
-    "node_modules/core-js/internals/create-property-descriptor.js": function node_modules_coreJs_internals_createPropertyDescriptorJs(exports, module) {
+    "../../node_modules/core-js/internals/create-property-descriptor.js": function __node_modules_coreJs_internals_createPropertyDescriptorJs(exports, module) {
       "use strict";
 
       module.exports = function (bitmap, value) {
@@ -177,9 +177,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/function-uncurry-this.js
+  // ../../node_modules/core-js/internals/function-uncurry-this.js
   var require_function_uncurry_this = __commonJS({
-    "node_modules/core-js/internals/function-uncurry-this.js": function node_modules_coreJs_internals_functionUncurryThisJs(exports, module) {
+    "../../node_modules/core-js/internals/function-uncurry-this.js": function __node_modules_coreJs_internals_functionUncurryThisJs(exports, module) {
       "use strict";
 
       var NATIVE_BIND = require_function_bind_native();
@@ -194,9 +194,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/classof-raw.js
+  // ../../node_modules/core-js/internals/classof-raw.js
   var require_classof_raw = __commonJS({
-    "node_modules/core-js/internals/classof-raw.js": function node_modules_coreJs_internals_classofRawJs(exports, module) {
+    "../../node_modules/core-js/internals/classof-raw.js": function __node_modules_coreJs_internals_classofRawJs(exports, module) {
       "use strict";
 
       var uncurryThis = require_function_uncurry_this();
@@ -208,9 +208,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/indexed-object.js
+  // ../../node_modules/core-js/internals/indexed-object.js
   var require_indexed_object = __commonJS({
-    "node_modules/core-js/internals/indexed-object.js": function node_modules_coreJs_internals_indexedObjectJs(exports, module) {
+    "../../node_modules/core-js/internals/indexed-object.js": function __node_modules_coreJs_internals_indexedObjectJs(exports, module) {
       "use strict";
 
       var uncurryThis = require_function_uncurry_this();
@@ -226,9 +226,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/is-null-or-undefined.js
+  // ../../node_modules/core-js/internals/is-null-or-undefined.js
   var require_is_null_or_undefined = __commonJS({
-    "node_modules/core-js/internals/is-null-or-undefined.js": function node_modules_coreJs_internals_isNullOrUndefinedJs(exports, module) {
+    "../../node_modules/core-js/internals/is-null-or-undefined.js": function __node_modules_coreJs_internals_isNullOrUndefinedJs(exports, module) {
       "use strict";
 
       module.exports = function (it) {
@@ -237,9 +237,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/require-object-coercible.js
+  // ../../node_modules/core-js/internals/require-object-coercible.js
   var require_require_object_coercible = __commonJS({
-    "node_modules/core-js/internals/require-object-coercible.js": function node_modules_coreJs_internals_requireObjectCoercibleJs(exports, module) {
+    "../../node_modules/core-js/internals/require-object-coercible.js": function __node_modules_coreJs_internals_requireObjectCoercibleJs(exports, module) {
       "use strict";
 
       var isNullOrUndefined = require_is_null_or_undefined();
@@ -251,9 +251,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/to-indexed-object.js
+  // ../../node_modules/core-js/internals/to-indexed-object.js
   var require_to_indexed_object = __commonJS({
-    "node_modules/core-js/internals/to-indexed-object.js": function node_modules_coreJs_internals_toIndexedObjectJs(exports, module) {
+    "../../node_modules/core-js/internals/to-indexed-object.js": function __node_modules_coreJs_internals_toIndexedObjectJs(exports, module) {
       "use strict";
 
       var IndexedObject = require_indexed_object();
@@ -264,9 +264,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/is-callable.js
+  // ../../node_modules/core-js/internals/is-callable.js
   var require_is_callable = __commonJS({
-    "node_modules/core-js/internals/is-callable.js": function node_modules_coreJs_internals_isCallableJs(exports, module) {
+    "../../node_modules/core-js/internals/is-callable.js": function __node_modules_coreJs_internals_isCallableJs(exports, module) {
       "use strict";
 
       var documentAll = (typeof document === "undefined" ? "undefined" : _typeof(document)) == "object" && document.all;
@@ -278,9 +278,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/is-object.js
+  // ../../node_modules/core-js/internals/is-object.js
   var require_is_object = __commonJS({
-    "node_modules/core-js/internals/is-object.js": function node_modules_coreJs_internals_isObjectJs(exports, module) {
+    "../../node_modules/core-js/internals/is-object.js": function __node_modules_coreJs_internals_isObjectJs(exports, module) {
       "use strict";
 
       var isCallable = require_is_callable();
@@ -290,9 +290,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/get-built-in.js
+  // ../../node_modules/core-js/internals/get-built-in.js
   var require_get_built_in = __commonJS({
-    "node_modules/core-js/internals/get-built-in.js": function node_modules_coreJs_internals_getBuiltInJs(exports, module) {
+    "../../node_modules/core-js/internals/get-built-in.js": function __node_modules_coreJs_internals_getBuiltInJs(exports, module) {
       "use strict";
 
       var globalThis2 = require_global_this();
@@ -306,9 +306,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/object-is-prototype-of.js
+  // ../../node_modules/core-js/internals/object-is-prototype-of.js
   var require_object_is_prototype_of = __commonJS({
-    "node_modules/core-js/internals/object-is-prototype-of.js": function node_modules_coreJs_internals_objectIsPrototypeOfJs(exports, module) {
+    "../../node_modules/core-js/internals/object-is-prototype-of.js": function __node_modules_coreJs_internals_objectIsPrototypeOfJs(exports, module) {
       "use strict";
 
       var uncurryThis = require_function_uncurry_this();
@@ -316,9 +316,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/environment-user-agent.js
+  // ../../node_modules/core-js/internals/environment-user-agent.js
   var require_environment_user_agent = __commonJS({
-    "node_modules/core-js/internals/environment-user-agent.js": function node_modules_coreJs_internals_environmentUserAgentJs(exports, module) {
+    "../../node_modules/core-js/internals/environment-user-agent.js": function __node_modules_coreJs_internals_environmentUserAgentJs(exports, module) {
       "use strict";
 
       var globalThis2 = require_global_this();
@@ -328,9 +328,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/environment-v8-version.js
+  // ../../node_modules/core-js/internals/environment-v8-version.js
   var require_environment_v8_version = __commonJS({
-    "node_modules/core-js/internals/environment-v8-version.js": function node_modules_coreJs_internals_environmentV8VersionJs(exports, module) {
+    "../../node_modules/core-js/internals/environment-v8-version.js": function __node_modules_coreJs_internals_environmentV8VersionJs(exports, module) {
       "use strict";
 
       var globalThis2 = require_global_this();
@@ -356,9 +356,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/symbol-constructor-detection.js
+  // ../../node_modules/core-js/internals/symbol-constructor-detection.js
   var require_symbol_constructor_detection = __commonJS({
-    "node_modules/core-js/internals/symbol-constructor-detection.js": function node_modules_coreJs_internals_symbolConstructorDetectionJs(exports, module) {
+    "../../node_modules/core-js/internals/symbol-constructor-detection.js": function __node_modules_coreJs_internals_symbolConstructorDetectionJs(exports, module) {
       "use strict";
 
       var V8_VERSION = require_environment_v8_version();
@@ -374,9 +374,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/use-symbol-as-uid.js
+  // ../../node_modules/core-js/internals/use-symbol-as-uid.js
   var require_use_symbol_as_uid = __commonJS({
-    "node_modules/core-js/internals/use-symbol-as-uid.js": function node_modules_coreJs_internals_useSymbolAsUidJs(exports, module) {
+    "../../node_modules/core-js/internals/use-symbol-as-uid.js": function __node_modules_coreJs_internals_useSymbolAsUidJs(exports, module) {
       "use strict";
 
       var NATIVE_SYMBOL = require_symbol_constructor_detection();
@@ -384,9 +384,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/is-symbol.js
+  // ../../node_modules/core-js/internals/is-symbol.js
   var require_is_symbol = __commonJS({
-    "node_modules/core-js/internals/is-symbol.js": function node_modules_coreJs_internals_isSymbolJs(exports, module) {
+    "../../node_modules/core-js/internals/is-symbol.js": function __node_modules_coreJs_internals_isSymbolJs(exports, module) {
       "use strict";
 
       var getBuiltIn = require_get_built_in();
@@ -403,9 +403,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/try-to-string.js
+  // ../../node_modules/core-js/internals/try-to-string.js
   var require_try_to_string = __commonJS({
-    "node_modules/core-js/internals/try-to-string.js": function node_modules_coreJs_internals_tryToStringJs(exports, module) {
+    "../../node_modules/core-js/internals/try-to-string.js": function __node_modules_coreJs_internals_tryToStringJs(exports, module) {
       "use strict";
 
       var $String = String;
@@ -419,9 +419,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/a-callable.js
+  // ../../node_modules/core-js/internals/a-callable.js
   var require_a_callable = __commonJS({
-    "node_modules/core-js/internals/a-callable.js": function node_modules_coreJs_internals_aCallableJs(exports, module) {
+    "../../node_modules/core-js/internals/a-callable.js": function __node_modules_coreJs_internals_aCallableJs(exports, module) {
       "use strict";
 
       var isCallable = require_is_callable();
@@ -434,9 +434,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/get-method.js
+  // ../../node_modules/core-js/internals/get-method.js
   var require_get_method = __commonJS({
-    "node_modules/core-js/internals/get-method.js": function node_modules_coreJs_internals_getMethodJs(exports, module) {
+    "../../node_modules/core-js/internals/get-method.js": function __node_modules_coreJs_internals_getMethodJs(exports, module) {
       "use strict";
 
       var aCallable = require_a_callable();
@@ -448,9 +448,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/ordinary-to-primitive.js
+  // ../../node_modules/core-js/internals/ordinary-to-primitive.js
   var require_ordinary_to_primitive = __commonJS({
-    "node_modules/core-js/internals/ordinary-to-primitive.js": function node_modules_coreJs_internals_ordinaryToPrimitiveJs(exports, module) {
+    "../../node_modules/core-js/internals/ordinary-to-primitive.js": function __node_modules_coreJs_internals_ordinaryToPrimitiveJs(exports, module) {
       "use strict";
 
       var call5 = require_function_call();
@@ -467,18 +467,18 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/is-pure.js
+  // ../../node_modules/core-js/internals/is-pure.js
   var require_is_pure = __commonJS({
-    "node_modules/core-js/internals/is-pure.js": function node_modules_coreJs_internals_isPureJs(exports, module) {
+    "../../node_modules/core-js/internals/is-pure.js": function __node_modules_coreJs_internals_isPureJs(exports, module) {
       "use strict";
 
       module.exports = false;
     }
   });
 
-  // node_modules/core-js/internals/define-global-property.js
+  // ../../node_modules/core-js/internals/define-global-property.js
   var require_define_global_property = __commonJS({
-    "node_modules/core-js/internals/define-global-property.js": function node_modules_coreJs_internals_defineGlobalPropertyJs(exports, module) {
+    "../../node_modules/core-js/internals/define-global-property.js": function __node_modules_coreJs_internals_defineGlobalPropertyJs(exports, module) {
       "use strict";
 
       var globalThis2 = require_global_this();
@@ -498,9 +498,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/shared-store.js
+  // ../../node_modules/core-js/internals/shared-store.js
   var require_shared_store = __commonJS({
-    "node_modules/core-js/internals/shared-store.js": function node_modules_coreJs_internals_sharedStoreJs(exports, module) {
+    "../../node_modules/core-js/internals/shared-store.js": function __node_modules_coreJs_internals_sharedStoreJs(exports, module) {
       "use strict";
 
       var IS_PURE = require_is_pure();
@@ -518,9 +518,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/shared.js
+  // ../../node_modules/core-js/internals/shared.js
   var require_shared = __commonJS({
-    "node_modules/core-js/internals/shared.js": function node_modules_coreJs_internals_sharedJs(exports, module) {
+    "../../node_modules/core-js/internals/shared.js": function __node_modules_coreJs_internals_sharedJs(exports, module) {
       "use strict";
 
       var store = require_shared_store();
@@ -531,9 +531,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/to-object.js
+  // ../../node_modules/core-js/internals/to-object.js
   var require_to_object = __commonJS({
-    "node_modules/core-js/internals/to-object.js": function node_modules_coreJs_internals_toObjectJs(exports, module) {
+    "../../node_modules/core-js/internals/to-object.js": function __node_modules_coreJs_internals_toObjectJs(exports, module) {
       "use strict";
 
       var requireObjectCoercible = require_require_object_coercible();
@@ -544,9 +544,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/has-own-property.js
+  // ../../node_modules/core-js/internals/has-own-property.js
   var require_has_own_property = __commonJS({
-    "node_modules/core-js/internals/has-own-property.js": function node_modules_coreJs_internals_hasOwnPropertyJs(exports, module) {
+    "../../node_modules/core-js/internals/has-own-property.js": function __node_modules_coreJs_internals_hasOwnPropertyJs(exports, module) {
       "use strict";
 
       var uncurryThis = require_function_uncurry_this();
@@ -558,9 +558,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/uid.js
+  // ../../node_modules/core-js/internals/uid.js
   var require_uid = __commonJS({
-    "node_modules/core-js/internals/uid.js": function node_modules_coreJs_internals_uidJs(exports, module) {
+    "../../node_modules/core-js/internals/uid.js": function __node_modules_coreJs_internals_uidJs(exports, module) {
       "use strict";
 
       var uncurryThis = require_function_uncurry_this();
@@ -573,9 +573,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/well-known-symbol.js
+  // ../../node_modules/core-js/internals/well-known-symbol.js
   var require_well_known_symbol = __commonJS({
-    "node_modules/core-js/internals/well-known-symbol.js": function node_modules_coreJs_internals_wellKnownSymbolJs(exports, module) {
+    "../../node_modules/core-js/internals/well-known-symbol.js": function __node_modules_coreJs_internals_wellKnownSymbolJs(exports, module) {
       "use strict";
 
       var globalThis2 = require_global_this();
@@ -596,9 +596,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/to-primitive.js
+  // ../../node_modules/core-js/internals/to-primitive.js
   var require_to_primitive = __commonJS({
-    "node_modules/core-js/internals/to-primitive.js": function node_modules_coreJs_internals_toPrimitiveJs(exports, module) {
+    "../../node_modules/core-js/internals/to-primitive.js": function __node_modules_coreJs_internals_toPrimitiveJs(exports, module) {
       "use strict";
 
       var call5 = require_function_call();
@@ -625,9 +625,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/to-property-key.js
+  // ../../node_modules/core-js/internals/to-property-key.js
   var require_to_property_key = __commonJS({
-    "node_modules/core-js/internals/to-property-key.js": function node_modules_coreJs_internals_toPropertyKeyJs(exports, module) {
+    "../../node_modules/core-js/internals/to-property-key.js": function __node_modules_coreJs_internals_toPropertyKeyJs(exports, module) {
       "use strict";
 
       var toPrimitive = require_to_primitive();
@@ -639,9 +639,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/document-create-element.js
+  // ../../node_modules/core-js/internals/document-create-element.js
   var require_document_create_element = __commonJS({
-    "node_modules/core-js/internals/document-create-element.js": function node_modules_coreJs_internals_documentCreateElementJs(exports, module) {
+    "../../node_modules/core-js/internals/document-create-element.js": function __node_modules_coreJs_internals_documentCreateElementJs(exports, module) {
       "use strict";
 
       var globalThis2 = require_global_this();
@@ -654,9 +654,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/ie8-dom-define.js
+  // ../../node_modules/core-js/internals/ie8-dom-define.js
   var require_ie8_dom_define = __commonJS({
-    "node_modules/core-js/internals/ie8-dom-define.js": function node_modules_coreJs_internals_ie8DomDefineJs(exports, module) {
+    "../../node_modules/core-js/internals/ie8-dom-define.js": function __node_modules_coreJs_internals_ie8DomDefineJs(exports, module) {
       "use strict";
 
       var DESCRIPTORS = require_descriptors();
@@ -672,9 +672,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/object-get-own-property-descriptor.js
+  // ../../node_modules/core-js/internals/object-get-own-property-descriptor.js
   var require_object_get_own_property_descriptor = __commonJS({
-    "node_modules/core-js/internals/object-get-own-property-descriptor.js": function node_modules_coreJs_internals_objectGetOwnPropertyDescriptorJs(exports) {
+    "../../node_modules/core-js/internals/object-get-own-property-descriptor.js": function __node_modules_coreJs_internals_objectGetOwnPropertyDescriptorJs(exports) {
       "use strict";
 
       var DESCRIPTORS = require_descriptors();
@@ -697,9 +697,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/v8-prototype-define-bug.js
+  // ../../node_modules/core-js/internals/v8-prototype-define-bug.js
   var require_v8_prototype_define_bug = __commonJS({
-    "node_modules/core-js/internals/v8-prototype-define-bug.js": function node_modules_coreJs_internals_v8PrototypeDefineBugJs(exports, module) {
+    "../../node_modules/core-js/internals/v8-prototype-define-bug.js": function __node_modules_coreJs_internals_v8PrototypeDefineBugJs(exports, module) {
       "use strict";
 
       var DESCRIPTORS = require_descriptors();
@@ -713,9 +713,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/an-object.js
+  // ../../node_modules/core-js/internals/an-object.js
   var require_an_object = __commonJS({
-    "node_modules/core-js/internals/an-object.js": function node_modules_coreJs_internals_anObjectJs(exports, module) {
+    "../../node_modules/core-js/internals/an-object.js": function __node_modules_coreJs_internals_anObjectJs(exports, module) {
       "use strict";
 
       var isObject = require_is_object();
@@ -728,9 +728,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/object-define-property.js
+  // ../../node_modules/core-js/internals/object-define-property.js
   var require_object_define_property = __commonJS({
-    "node_modules/core-js/internals/object-define-property.js": function node_modules_coreJs_internals_objectDefinePropertyJs(exports) {
+    "../../node_modules/core-js/internals/object-define-property.js": function __node_modules_coreJs_internals_objectDefinePropertyJs(exports) {
       "use strict";
 
       var DESCRIPTORS = require_descriptors();
@@ -774,9 +774,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/create-non-enumerable-property.js
+  // ../../node_modules/core-js/internals/create-non-enumerable-property.js
   var require_create_non_enumerable_property = __commonJS({
-    "node_modules/core-js/internals/create-non-enumerable-property.js": function node_modules_coreJs_internals_createNonEnumerablePropertyJs(exports, module) {
+    "../../node_modules/core-js/internals/create-non-enumerable-property.js": function __node_modules_coreJs_internals_createNonEnumerablePropertyJs(exports, module) {
       "use strict";
 
       var DESCRIPTORS = require_descriptors();
@@ -791,9 +791,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/function-name.js
+  // ../../node_modules/core-js/internals/function-name.js
   var require_function_name = __commonJS({
-    "node_modules/core-js/internals/function-name.js": function node_modules_coreJs_internals_functionNameJs(exports, module) {
+    "../../node_modules/core-js/internals/function-name.js": function __node_modules_coreJs_internals_functionNameJs(exports, module) {
       "use strict";
 
       var DESCRIPTORS = require_descriptors();
@@ -811,9 +811,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/inspect-source.js
+  // ../../node_modules/core-js/internals/inspect-source.js
   var require_inspect_source = __commonJS({
-    "node_modules/core-js/internals/inspect-source.js": function node_modules_coreJs_internals_inspectSourceJs(exports, module) {
+    "../../node_modules/core-js/internals/inspect-source.js": function __node_modules_coreJs_internals_inspectSourceJs(exports, module) {
       "use strict";
 
       var uncurryThis = require_function_uncurry_this();
@@ -829,9 +829,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/weak-map-basic-detection.js
+  // ../../node_modules/core-js/internals/weak-map-basic-detection.js
   var require_weak_map_basic_detection = __commonJS({
-    "node_modules/core-js/internals/weak-map-basic-detection.js": function node_modules_coreJs_internals_weakMapBasicDetectionJs(exports, module) {
+    "../../node_modules/core-js/internals/weak-map-basic-detection.js": function __node_modules_coreJs_internals_weakMapBasicDetectionJs(exports, module) {
       "use strict";
 
       var globalThis2 = require_global_this();
@@ -841,9 +841,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/shared-key.js
+  // ../../node_modules/core-js/internals/shared-key.js
   var require_shared_key = __commonJS({
-    "node_modules/core-js/internals/shared-key.js": function node_modules_coreJs_internals_sharedKeyJs(exports, module) {
+    "../../node_modules/core-js/internals/shared-key.js": function __node_modules_coreJs_internals_sharedKeyJs(exports, module) {
       "use strict";
 
       var shared = require_shared();
@@ -855,18 +855,18 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/hidden-keys.js
+  // ../../node_modules/core-js/internals/hidden-keys.js
   var require_hidden_keys = __commonJS({
-    "node_modules/core-js/internals/hidden-keys.js": function node_modules_coreJs_internals_hiddenKeysJs(exports, module) {
+    "../../node_modules/core-js/internals/hidden-keys.js": function __node_modules_coreJs_internals_hiddenKeysJs(exports, module) {
       "use strict";
 
       module.exports = {};
     }
   });
 
-  // node_modules/core-js/internals/internal-state.js
+  // ../../node_modules/core-js/internals/internal-state.js
   var require_internal_state = __commonJS({
-    "node_modules/core-js/internals/internal-state.js": function node_modules_coreJs_internals_internalStateJs(exports, module) {
+    "../../node_modules/core-js/internals/internal-state.js": function __node_modules_coreJs_internals_internalStateJs(exports, module) {
       "use strict";
 
       var NATIVE_WEAK_MAP = require_weak_map_basic_detection();
@@ -940,9 +940,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/make-built-in.js
+  // ../../node_modules/core-js/internals/make-built-in.js
   var require_make_built_in = __commonJS({
-    "node_modules/core-js/internals/make-built-in.js": function node_modules_coreJs_internals_makeBuiltInJs(exports, module) {
+    "../../node_modules/core-js/internals/make-built-in.js": function __node_modules_coreJs_internals_makeBuiltInJs(exports, module) {
       "use strict";
 
       var uncurryThis = require_function_uncurry_this();
@@ -1002,9 +1002,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/define-built-in.js
+  // ../../node_modules/core-js/internals/define-built-in.js
   var require_define_built_in = __commonJS({
-    "node_modules/core-js/internals/define-built-in.js": function node_modules_coreJs_internals_defineBuiltInJs(exports, module) {
+    "../../node_modules/core-js/internals/define-built-in.js": function __node_modules_coreJs_internals_defineBuiltInJs(exports, module) {
       "use strict";
 
       var isCallable = require_is_callable();
@@ -1034,9 +1034,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/math-trunc.js
+  // ../../node_modules/core-js/internals/math-trunc.js
   var require_math_trunc = __commonJS({
-    "node_modules/core-js/internals/math-trunc.js": function node_modules_coreJs_internals_mathTruncJs(exports, module) {
+    "../../node_modules/core-js/internals/math-trunc.js": function __node_modules_coreJs_internals_mathTruncJs(exports, module) {
       "use strict";
 
       var ceil = Math.ceil;
@@ -1048,9 +1048,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/to-integer-or-infinity.js
+  // ../../node_modules/core-js/internals/to-integer-or-infinity.js
   var require_to_integer_or_infinity = __commonJS({
-    "node_modules/core-js/internals/to-integer-or-infinity.js": function node_modules_coreJs_internals_toIntegerOrInfinityJs(exports, module) {
+    "../../node_modules/core-js/internals/to-integer-or-infinity.js": function __node_modules_coreJs_internals_toIntegerOrInfinityJs(exports, module) {
       "use strict";
 
       var trunc = require_math_trunc();
@@ -1061,9 +1061,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/to-absolute-index.js
+  // ../../node_modules/core-js/internals/to-absolute-index.js
   var require_to_absolute_index = __commonJS({
-    "node_modules/core-js/internals/to-absolute-index.js": function node_modules_coreJs_internals_toAbsoluteIndexJs(exports, module) {
+    "../../node_modules/core-js/internals/to-absolute-index.js": function __node_modules_coreJs_internals_toAbsoluteIndexJs(exports, module) {
       "use strict";
 
       var toIntegerOrInfinity = require_to_integer_or_infinity();
@@ -1076,9 +1076,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/to-length.js
+  // ../../node_modules/core-js/internals/to-length.js
   var require_to_length = __commonJS({
-    "node_modules/core-js/internals/to-length.js": function node_modules_coreJs_internals_toLengthJs(exports, module) {
+    "../../node_modules/core-js/internals/to-length.js": function __node_modules_coreJs_internals_toLengthJs(exports, module) {
       "use strict";
 
       var toIntegerOrInfinity = require_to_integer_or_infinity();
@@ -1090,9 +1090,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/length-of-array-like.js
+  // ../../node_modules/core-js/internals/length-of-array-like.js
   var require_length_of_array_like = __commonJS({
-    "node_modules/core-js/internals/length-of-array-like.js": function node_modules_coreJs_internals_lengthOfArrayLikeJs(exports, module) {
+    "../../node_modules/core-js/internals/length-of-array-like.js": function __node_modules_coreJs_internals_lengthOfArrayLikeJs(exports, module) {
       "use strict";
 
       var toLength = require_to_length();
@@ -1102,9 +1102,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/array-includes.js
+  // ../../node_modules/core-js/internals/array-includes.js
   var require_array_includes = __commonJS({
-    "node_modules/core-js/internals/array-includes.js": function node_modules_coreJs_internals_arrayIncludesJs(exports, module) {
+    "../../node_modules/core-js/internals/array-includes.js": function __node_modules_coreJs_internals_arrayIncludesJs(exports, module) {
       "use strict";
 
       var toIndexedObject = require_to_indexed_object();
@@ -1137,9 +1137,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/object-keys-internal.js
+  // ../../node_modules/core-js/internals/object-keys-internal.js
   var require_object_keys_internal = __commonJS({
-    "node_modules/core-js/internals/object-keys-internal.js": function node_modules_coreJs_internals_objectKeysInternalJs(exports, module) {
+    "../../node_modules/core-js/internals/object-keys-internal.js": function __node_modules_coreJs_internals_objectKeysInternalJs(exports, module) {
       "use strict";
 
       var uncurryThis = require_function_uncurry_this();
@@ -1162,18 +1162,18 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/enum-bug-keys.js
+  // ../../node_modules/core-js/internals/enum-bug-keys.js
   var require_enum_bug_keys = __commonJS({
-    "node_modules/core-js/internals/enum-bug-keys.js": function node_modules_coreJs_internals_enumBugKeysJs(exports, module) {
+    "../../node_modules/core-js/internals/enum-bug-keys.js": function __node_modules_coreJs_internals_enumBugKeysJs(exports, module) {
       "use strict";
 
       module.exports = ["constructor", "hasOwnProperty", "isPrototypeOf", "propertyIsEnumerable", "toLocaleString", "toString", "valueOf"];
     }
   });
 
-  // node_modules/core-js/internals/object-get-own-property-names.js
+  // ../../node_modules/core-js/internals/object-get-own-property-names.js
   var require_object_get_own_property_names = __commonJS({
-    "node_modules/core-js/internals/object-get-own-property-names.js": function node_modules_coreJs_internals_objectGetOwnPropertyNamesJs(exports) {
+    "../../node_modules/core-js/internals/object-get-own-property-names.js": function __node_modules_coreJs_internals_objectGetOwnPropertyNamesJs(exports) {
       "use strict";
 
       var internalObjectKeys = require_object_keys_internal();
@@ -1185,18 +1185,18 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/object-get-own-property-symbols.js
+  // ../../node_modules/core-js/internals/object-get-own-property-symbols.js
   var require_object_get_own_property_symbols = __commonJS({
-    "node_modules/core-js/internals/object-get-own-property-symbols.js": function node_modules_coreJs_internals_objectGetOwnPropertySymbolsJs(exports) {
+    "../../node_modules/core-js/internals/object-get-own-property-symbols.js": function __node_modules_coreJs_internals_objectGetOwnPropertySymbolsJs(exports) {
       "use strict";
 
       exports.f = Object.getOwnPropertySymbols;
     }
   });
 
-  // node_modules/core-js/internals/own-keys.js
+  // ../../node_modules/core-js/internals/own-keys.js
   var require_own_keys = __commonJS({
-    "node_modules/core-js/internals/own-keys.js": function node_modules_coreJs_internals_ownKeysJs(exports, module) {
+    "../../node_modules/core-js/internals/own-keys.js": function __node_modules_coreJs_internals_ownKeysJs(exports, module) {
       "use strict";
 
       var getBuiltIn = require_get_built_in();
@@ -1213,9 +1213,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/copy-constructor-properties.js
+  // ../../node_modules/core-js/internals/copy-constructor-properties.js
   var require_copy_constructor_properties = __commonJS({
-    "node_modules/core-js/internals/copy-constructor-properties.js": function node_modules_coreJs_internals_copyConstructorPropertiesJs(exports, module) {
+    "../../node_modules/core-js/internals/copy-constructor-properties.js": function __node_modules_coreJs_internals_copyConstructorPropertiesJs(exports, module) {
       "use strict";
 
       var hasOwn = require_has_own_property();
@@ -1236,9 +1236,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/is-forced.js
+  // ../../node_modules/core-js/internals/is-forced.js
   var require_is_forced = __commonJS({
-    "node_modules/core-js/internals/is-forced.js": function node_modules_coreJs_internals_isForcedJs(exports, module) {
+    "../../node_modules/core-js/internals/is-forced.js": function __node_modules_coreJs_internals_isForcedJs(exports, module) {
       "use strict";
 
       var fails = require_fails();
@@ -1258,9 +1258,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/export.js
+  // ../../node_modules/core-js/internals/export.js
   var require_export = __commonJS({
-    "node_modules/core-js/internals/export.js": function node_modules_coreJs_internals_exportJs(exports, module) {
+    "../../node_modules/core-js/internals/export.js": function __node_modules_coreJs_internals_exportJs(exports, module) {
       "use strict";
 
       var globalThis2 = require_global_this();
@@ -1302,9 +1302,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/object-keys.js
+  // ../../node_modules/core-js/internals/object-keys.js
   var require_object_keys = __commonJS({
-    "node_modules/core-js/internals/object-keys.js": function node_modules_coreJs_internals_objectKeysJs(exports, module) {
+    "../../node_modules/core-js/internals/object-keys.js": function __node_modules_coreJs_internals_objectKeysJs(exports, module) {
       "use strict";
 
       var internalObjectKeys = require_object_keys_internal();
@@ -1315,9 +1315,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/object-assign.js
+  // ../../node_modules/core-js/internals/object-assign.js
   var require_object_assign = __commonJS({
-    "node_modules/core-js/internals/object-assign.js": function node_modules_coreJs_internals_objectAssignJs(exports, module) {
+    "../../node_modules/core-js/internals/object-assign.js": function __node_modules_coreJs_internals_objectAssignJs(exports, module) {
       "use strict";
 
       var DESCRIPTORS = require_descriptors();
@@ -1377,9 +1377,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/modules/es.object.assign.js
+  // ../../node_modules/core-js/modules/es.object.assign.js
   var require_es_object_assign = __commonJS({
-    "node_modules/core-js/modules/es.object.assign.js": function node_modules_coreJs_modules_esObjectAssignJs() {
+    "../../node_modules/core-js/modules/es.object.assign.js": function __node_modules_coreJs_modules_esObjectAssignJs() {
       "use strict";
 
       var $ = require_export();
@@ -1395,9 +1395,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/path.js
+  // ../../node_modules/core-js/internals/path.js
   var require_path = __commonJS({
-    "node_modules/core-js/internals/path.js": function node_modules_coreJs_internals_pathJs(exports, module) {
+    "../../node_modules/core-js/internals/path.js": function __node_modules_coreJs_internals_pathJs(exports, module) {
       "use strict";
 
       var globalThis2 = require_global_this();
@@ -1405,9 +1405,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/es/object/assign.js
+  // ../../node_modules/core-js/es/object/assign.js
   var require_assign = __commonJS({
-    "node_modules/core-js/es/object/assign.js": function node_modules_coreJs_es_object_assignJs(exports, module) {
+    "../../node_modules/core-js/es/object/assign.js": function __node_modules_coreJs_es_object_assignJs(exports, module) {
       "use strict";
 
       require_es_object_assign();
@@ -1416,9 +1416,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/correct-prototype-getter.js
+  // ../../node_modules/core-js/internals/correct-prototype-getter.js
   var require_correct_prototype_getter = __commonJS({
-    "node_modules/core-js/internals/correct-prototype-getter.js": function node_modules_coreJs_internals_correctPrototypeGetterJs(exports, module) {
+    "../../node_modules/core-js/internals/correct-prototype-getter.js": function __node_modules_coreJs_internals_correctPrototypeGetterJs(exports, module) {
       "use strict";
 
       var fails = require_fails();
@@ -1430,9 +1430,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/object-get-prototype-of.js
+  // ../../node_modules/core-js/internals/object-get-prototype-of.js
   var require_object_get_prototype_of = __commonJS({
-    "node_modules/core-js/internals/object-get-prototype-of.js": function node_modules_coreJs_internals_objectGetPrototypeOfJs(exports, module) {
+    "../../node_modules/core-js/internals/object-get-prototype-of.js": function __node_modules_coreJs_internals_objectGetPrototypeOfJs(exports, module) {
       "use strict";
 
       var hasOwn = require_has_own_property();
@@ -1455,9 +1455,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/object-to-array.js
+  // ../../node_modules/core-js/internals/object-to-array.js
   var require_object_to_array = __commonJS({
-    "node_modules/core-js/internals/object-to-array.js": function node_modules_coreJs_internals_objectToArrayJs(exports, module) {
+    "../../node_modules/core-js/internals/object-to-array.js": function __node_modules_coreJs_internals_objectToArrayJs(exports, module) {
       "use strict";
 
       var DESCRIPTORS = require_descriptors();
@@ -1503,9 +1503,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/modules/es.object.entries.js
+  // ../../node_modules/core-js/modules/es.object.entries.js
   var require_es_object_entries = __commonJS({
-    "node_modules/core-js/modules/es.object.entries.js": function node_modules_coreJs_modules_esObjectEntriesJs() {
+    "../../node_modules/core-js/modules/es.object.entries.js": function __node_modules_coreJs_modules_esObjectEntriesJs() {
       "use strict";
 
       var $ = require_export();
@@ -1521,9 +1521,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/es/object/entries.js
+  // ../../node_modules/core-js/es/object/entries.js
   var require_entries = __commonJS({
-    "node_modules/core-js/es/object/entries.js": function node_modules_coreJs_es_object_entriesJs(exports, module) {
+    "../../node_modules/core-js/es/object/entries.js": function __node_modules_coreJs_es_object_entriesJs(exports, module) {
       "use strict";
 
       require_es_object_entries();
@@ -1532,9 +1532,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/modules/es.object.values.js
+  // ../../node_modules/core-js/modules/es.object.values.js
   var require_es_object_values = __commonJS({
-    "node_modules/core-js/modules/es.object.values.js": function node_modules_coreJs_modules_esObjectValuesJs() {
+    "../../node_modules/core-js/modules/es.object.values.js": function __node_modules_coreJs_modules_esObjectValuesJs() {
       "use strict";
 
       var $ = require_export();
@@ -1550,9 +1550,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/es/object/values.js
+  // ../../node_modules/core-js/es/object/values.js
   var require_values = __commonJS({
-    "node_modules/core-js/es/object/values.js": function node_modules_coreJs_es_object_valuesJs(exports, module) {
+    "../../node_modules/core-js/es/object/values.js": function __node_modules_coreJs_es_object_valuesJs(exports, module) {
       "use strict";
 
       require_es_object_values();
@@ -1561,9 +1561,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/to-string-tag-support.js
+  // ../../node_modules/core-js/internals/to-string-tag-support.js
   var require_to_string_tag_support = __commonJS({
-    "node_modules/core-js/internals/to-string-tag-support.js": function node_modules_coreJs_internals_toStringTagSupportJs(exports, module) {
+    "../../node_modules/core-js/internals/to-string-tag-support.js": function __node_modules_coreJs_internals_toStringTagSupportJs(exports, module) {
       "use strict";
 
       var wellKnownSymbol = require_well_known_symbol();
@@ -1574,9 +1574,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/classof.js
+  // ../../node_modules/core-js/internals/classof.js
   var require_classof = __commonJS({
-    "node_modules/core-js/internals/classof.js": function node_modules_coreJs_internals_classofJs(exports, module) {
+    "../../node_modules/core-js/internals/classof.js": function __node_modules_coreJs_internals_classofJs(exports, module) {
       "use strict";
 
       var TO_STRING_TAG_SUPPORT = require_to_string_tag_support();
@@ -1600,9 +1600,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/to-string.js
+  // ../../node_modules/core-js/internals/to-string.js
   var require_to_string = __commonJS({
-    "node_modules/core-js/internals/to-string.js": function node_modules_coreJs_internals_toStringJs(exports, module) {
+    "../../node_modules/core-js/internals/to-string.js": function __node_modules_coreJs_internals_toStringJs(exports, module) {
       "use strict";
 
       var classof = require_classof();
@@ -1614,9 +1614,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/string-multibyte.js
+  // ../../node_modules/core-js/internals/string-multibyte.js
   var require_string_multibyte = __commonJS({
-    "node_modules/core-js/internals/string-multibyte.js": function node_modules_coreJs_internals_stringMultibyteJs(exports, module) {
+    "../../node_modules/core-js/internals/string-multibyte.js": function __node_modules_coreJs_internals_stringMultibyteJs(exports, module) {
       "use strict";
 
       var uncurryThis = require_function_uncurry_this();
@@ -1648,9 +1648,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/object-define-properties.js
+  // ../../node_modules/core-js/internals/object-define-properties.js
   var require_object_define_properties = __commonJS({
-    "node_modules/core-js/internals/object-define-properties.js": function node_modules_coreJs_internals_objectDefinePropertiesJs(exports) {
+    "../../node_modules/core-js/internals/object-define-properties.js": function __node_modules_coreJs_internals_objectDefinePropertiesJs(exports) {
       "use strict";
 
       var DESCRIPTORS = require_descriptors();
@@ -1672,9 +1672,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/html.js
+  // ../../node_modules/core-js/internals/html.js
   var require_html = __commonJS({
-    "node_modules/core-js/internals/html.js": function node_modules_coreJs_internals_htmlJs(exports, module) {
+    "../../node_modules/core-js/internals/html.js": function __node_modules_coreJs_internals_htmlJs(exports, module) {
       "use strict";
 
       var getBuiltIn = require_get_built_in();
@@ -1682,9 +1682,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/object-create.js
+  // ../../node_modules/core-js/internals/object-create.js
   var require_object_create = __commonJS({
-    "node_modules/core-js/internals/object-create.js": function node_modules_coreJs_internals_objectCreateJs(exports, module) {
+    "../../node_modules/core-js/internals/object-create.js": function __node_modules_coreJs_internals_objectCreateJs(exports, module) {
       "use strict";
 
       var anObject = require_an_object();
@@ -1747,9 +1747,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/iterators-core.js
+  // ../../node_modules/core-js/internals/iterators-core.js
   var require_iterators_core = __commonJS({
-    "node_modules/core-js/internals/iterators-core.js": function node_modules_coreJs_internals_iteratorsCoreJs(exports, module) {
+    "../../node_modules/core-js/internals/iterators-core.js": function __node_modules_coreJs_internals_iteratorsCoreJs(exports, module) {
       "use strict";
 
       var fails = require_fails();
@@ -1789,9 +1789,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/set-to-string-tag.js
+  // ../../node_modules/core-js/internals/set-to-string-tag.js
   var require_set_to_string_tag = __commonJS({
-    "node_modules/core-js/internals/set-to-string-tag.js": function node_modules_coreJs_internals_setToStringTagJs(exports, module) {
+    "../../node_modules/core-js/internals/set-to-string-tag.js": function __node_modules_coreJs_internals_setToStringTagJs(exports, module) {
       "use strict";
 
       var defineProperty = require_object_define_property().f;
@@ -1810,18 +1810,18 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/iterators.js
+  // ../../node_modules/core-js/internals/iterators.js
   var require_iterators = __commonJS({
-    "node_modules/core-js/internals/iterators.js": function node_modules_coreJs_internals_iteratorsJs(exports, module) {
+    "../../node_modules/core-js/internals/iterators.js": function __node_modules_coreJs_internals_iteratorsJs(exports, module) {
       "use strict";
 
       module.exports = Object.create ? /* @__PURE__ */Object.create(null) : {};
     }
   });
 
-  // node_modules/core-js/internals/iterator-create-constructor.js
+  // ../../node_modules/core-js/internals/iterator-create-constructor.js
   var require_iterator_create_constructor = __commonJS({
-    "node_modules/core-js/internals/iterator-create-constructor.js": function node_modules_coreJs_internals_iteratorCreateConstructorJs(exports, module) {
+    "../../node_modules/core-js/internals/iterator-create-constructor.js": function __node_modules_coreJs_internals_iteratorCreateConstructorJs(exports, module) {
       "use strict";
 
       var IteratorPrototype = require_iterators_core().IteratorPrototype;
@@ -1844,9 +1844,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/function-uncurry-this-accessor.js
+  // ../../node_modules/core-js/internals/function-uncurry-this-accessor.js
   var require_function_uncurry_this_accessor = __commonJS({
-    "node_modules/core-js/internals/function-uncurry-this-accessor.js": function node_modules_coreJs_internals_functionUncurryThisAccessorJs(exports, module) {
+    "../../node_modules/core-js/internals/function-uncurry-this-accessor.js": function __node_modules_coreJs_internals_functionUncurryThisAccessorJs(exports, module) {
       "use strict";
 
       var uncurryThis = require_function_uncurry_this();
@@ -1859,9 +1859,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/is-possible-prototype.js
+  // ../../node_modules/core-js/internals/is-possible-prototype.js
   var require_is_possible_prototype = __commonJS({
-    "node_modules/core-js/internals/is-possible-prototype.js": function node_modules_coreJs_internals_isPossiblePrototypeJs(exports, module) {
+    "../../node_modules/core-js/internals/is-possible-prototype.js": function __node_modules_coreJs_internals_isPossiblePrototypeJs(exports, module) {
       "use strict";
 
       var isObject = require_is_object();
@@ -1871,9 +1871,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/a-possible-prototype.js
+  // ../../node_modules/core-js/internals/a-possible-prototype.js
   var require_a_possible_prototype = __commonJS({
-    "node_modules/core-js/internals/a-possible-prototype.js": function node_modules_coreJs_internals_aPossiblePrototypeJs(exports, module) {
+    "../../node_modules/core-js/internals/a-possible-prototype.js": function __node_modules_coreJs_internals_aPossiblePrototypeJs(exports, module) {
       "use strict";
 
       var isPossiblePrototype = require_is_possible_prototype();
@@ -1886,9 +1886,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/object-set-prototype-of.js
+  // ../../node_modules/core-js/internals/object-set-prototype-of.js
   var require_object_set_prototype_of = __commonJS({
-    "node_modules/core-js/internals/object-set-prototype-of.js": function node_modules_coreJs_internals_objectSetPrototypeOfJs(exports, module) {
+    "../../node_modules/core-js/internals/object-set-prototype-of.js": function __node_modules_coreJs_internals_objectSetPrototypeOfJs(exports, module) {
       "use strict";
 
       var uncurryThisAccessor = require_function_uncurry_this_accessor();
@@ -1915,9 +1915,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/iterator-define.js
+  // ../../node_modules/core-js/internals/iterator-define.js
   var require_iterator_define = __commonJS({
-    "node_modules/core-js/internals/iterator-define.js": function node_modules_coreJs_internals_iteratorDefineJs(exports, module) {
+    "../../node_modules/core-js/internals/iterator-define.js": function __node_modules_coreJs_internals_iteratorDefineJs(exports, module) {
       "use strict";
 
       var $ = require_export();
@@ -2026,9 +2026,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/create-iter-result-object.js
+  // ../../node_modules/core-js/internals/create-iter-result-object.js
   var require_create_iter_result_object = __commonJS({
-    "node_modules/core-js/internals/create-iter-result-object.js": function node_modules_coreJs_internals_createIterResultObjectJs(exports, module) {
+    "../../node_modules/core-js/internals/create-iter-result-object.js": function __node_modules_coreJs_internals_createIterResultObjectJs(exports, module) {
       "use strict";
 
       module.exports = function (value, done) {
@@ -2040,9 +2040,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/modules/es.string.iterator.js
+  // ../../node_modules/core-js/modules/es.string.iterator.js
   var require_es_string_iterator = __commonJS({
-    "node_modules/core-js/modules/es.string.iterator.js": function node_modules_coreJs_modules_esStringIteratorJs() {
+    "../../node_modules/core-js/modules/es.string.iterator.js": function __node_modules_coreJs_modules_esStringIteratorJs() {
       "use strict";
 
       var charAt = require_string_multibyte().charAt;
@@ -2072,9 +2072,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/function-uncurry-this-clause.js
+  // ../../node_modules/core-js/internals/function-uncurry-this-clause.js
   var require_function_uncurry_this_clause = __commonJS({
-    "node_modules/core-js/internals/function-uncurry-this-clause.js": function node_modules_coreJs_internals_functionUncurryThisClauseJs(exports, module) {
+    "../../node_modules/core-js/internals/function-uncurry-this-clause.js": function __node_modules_coreJs_internals_functionUncurryThisClauseJs(exports, module) {
       "use strict";
 
       var classofRaw = require_classof_raw();
@@ -2085,9 +2085,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/function-bind-context.js
+  // ../../node_modules/core-js/internals/function-bind-context.js
   var require_function_bind_context = __commonJS({
-    "node_modules/core-js/internals/function-bind-context.js": function node_modules_coreJs_internals_functionBindContextJs(exports, module) {
+    "../../node_modules/core-js/internals/function-bind-context.js": function __node_modules_coreJs_internals_functionBindContextJs(exports, module) {
       "use strict";
 
       var uncurryThis = require_function_uncurry_this_clause();
@@ -2103,9 +2103,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/iterator-close.js
+  // ../../node_modules/core-js/internals/iterator-close.js
   var require_iterator_close = __commonJS({
-    "node_modules/core-js/internals/iterator-close.js": function node_modules_coreJs_internals_iteratorCloseJs(exports, module) {
+    "../../node_modules/core-js/internals/iterator-close.js": function __node_modules_coreJs_internals_iteratorCloseJs(exports, module) {
       "use strict";
 
       var call5 = require_function_call();
@@ -2133,9 +2133,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/call-with-safe-iteration-closing.js
+  // ../../node_modules/core-js/internals/call-with-safe-iteration-closing.js
   var require_call_with_safe_iteration_closing = __commonJS({
-    "node_modules/core-js/internals/call-with-safe-iteration-closing.js": function node_modules_coreJs_internals_callWithSafeIterationClosingJs(exports, module) {
+    "../../node_modules/core-js/internals/call-with-safe-iteration-closing.js": function __node_modules_coreJs_internals_callWithSafeIterationClosingJs(exports, module) {
       "use strict";
 
       var anObject = require_an_object();
@@ -2150,9 +2150,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/is-array-iterator-method.js
+  // ../../node_modules/core-js/internals/is-array-iterator-method.js
   var require_is_array_iterator_method = __commonJS({
-    "node_modules/core-js/internals/is-array-iterator-method.js": function node_modules_coreJs_internals_isArrayIteratorMethodJs(exports, module) {
+    "../../node_modules/core-js/internals/is-array-iterator-method.js": function __node_modules_coreJs_internals_isArrayIteratorMethodJs(exports, module) {
       "use strict";
 
       var wellKnownSymbol = require_well_known_symbol();
@@ -2165,9 +2165,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/is-constructor.js
+  // ../../node_modules/core-js/internals/is-constructor.js
   var require_is_constructor = __commonJS({
-    "node_modules/core-js/internals/is-constructor.js": function node_modules_coreJs_internals_isConstructorJs(exports, module) {
+    "../../node_modules/core-js/internals/is-constructor.js": function __node_modules_coreJs_internals_isConstructorJs(exports, module) {
       "use strict";
 
       var uncurryThis = require_function_uncurry_this();
@@ -2214,9 +2214,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/create-property.js
+  // ../../node_modules/core-js/internals/create-property.js
   var require_create_property = __commonJS({
-    "node_modules/core-js/internals/create-property.js": function node_modules_coreJs_internals_createPropertyJs(exports, module) {
+    "../../node_modules/core-js/internals/create-property.js": function __node_modules_coreJs_internals_createPropertyJs(exports, module) {
       "use strict";
 
       var DESCRIPTORS = require_descriptors();
@@ -2228,9 +2228,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/is-array.js
+  // ../../node_modules/core-js/internals/is-array.js
   var require_is_array = __commonJS({
-    "node_modules/core-js/internals/is-array.js": function node_modules_coreJs_internals_isArrayJs(exports, module) {
+    "../../node_modules/core-js/internals/is-array.js": function __node_modules_coreJs_internals_isArrayJs(exports, module) {
       "use strict";
 
       var classof = require_classof_raw();
@@ -2240,9 +2240,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/array-set-length.js
+  // ../../node_modules/core-js/internals/array-set-length.js
   var require_array_set_length = __commonJS({
-    "node_modules/core-js/internals/array-set-length.js": function node_modules_coreJs_internals_arraySetLengthJs(exports, module) {
+    "../../node_modules/core-js/internals/array-set-length.js": function __node_modules_coreJs_internals_arraySetLengthJs(exports, module) {
       "use strict";
 
       var DESCRIPTORS = require_descriptors();
@@ -2270,9 +2270,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/get-iterator-method-internal.js
+  // ../../node_modules/core-js/internals/get-iterator-method-internal.js
   var require_get_iterator_method_internal = __commonJS({
-    "node_modules/core-js/internals/get-iterator-method-internal.js": function node_modules_coreJs_internals_getIteratorMethodInternalJs(exports, module) {
+    "../../node_modules/core-js/internals/get-iterator-method-internal.js": function __node_modules_coreJs_internals_getIteratorMethodInternalJs(exports, module) {
       "use strict";
 
       var classof = require_classof_raw();
@@ -2287,9 +2287,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/get-iterator-internal.js
+  // ../../node_modules/core-js/internals/get-iterator-internal.js
   var require_get_iterator_internal = __commonJS({
-    "node_modules/core-js/internals/get-iterator-internal.js": function node_modules_coreJs_internals_getIteratorInternalJs(exports, module) {
+    "../../node_modules/core-js/internals/get-iterator-internal.js": function __node_modules_coreJs_internals_getIteratorInternalJs(exports, module) {
       "use strict";
 
       var call5 = require_function_call();
@@ -2306,9 +2306,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/does-not-exceed-safe-integer.js
+  // ../../node_modules/core-js/internals/does-not-exceed-safe-integer.js
   var require_does_not_exceed_safe_integer = __commonJS({
-    "node_modules/core-js/internals/does-not-exceed-safe-integer.js": function node_modules_coreJs_internals_doesNotExceedSafeIntegerJs(exports, module) {
+    "../../node_modules/core-js/internals/does-not-exceed-safe-integer.js": function __node_modules_coreJs_internals_doesNotExceedSafeIntegerJs(exports, module) {
       "use strict";
 
       var $TypeError = TypeError;
@@ -2320,9 +2320,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/array-from.js
+  // ../../node_modules/core-js/internals/array-from.js
   var require_array_from = __commonJS({
-    "node_modules/core-js/internals/array-from.js": function node_modules_coreJs_internals_arrayFromJs(exports, module) {
+    "../../node_modules/core-js/internals/array-from.js": function __node_modules_coreJs_internals_arrayFromJs(exports, module) {
       "use strict";
 
       var bind = require_function_bind_context();
@@ -2380,9 +2380,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/check-correctness-of-iteration.js
+  // ../../node_modules/core-js/internals/check-correctness-of-iteration.js
   var require_check_correctness_of_iteration = __commonJS({
-    "node_modules/core-js/internals/check-correctness-of-iteration.js": function node_modules_coreJs_internals_checkCorrectnessOfIterationJs(exports, module) {
+    "../../node_modules/core-js/internals/check-correctness-of-iteration.js": function __node_modules_coreJs_internals_checkCorrectnessOfIterationJs(exports, module) {
       "use strict";
 
       var wellKnownSymbol = require_well_known_symbol();
@@ -2434,9 +2434,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/modules/es.array.from.js
+  // ../../node_modules/core-js/modules/es.array.from.js
   var require_es_array_from = __commonJS({
-    "node_modules/core-js/modules/es.array.from.js": function node_modules_coreJs_modules_esArrayFromJs() {
+    "../../node_modules/core-js/modules/es.array.from.js": function __node_modules_coreJs_modules_esArrayFromJs() {
       "use strict";
 
       var $ = require_export();
@@ -2455,9 +2455,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/es/array/from.js
+  // ../../node_modules/core-js/es/array/from.js
   var require_from = __commonJS({
-    "node_modules/core-js/es/array/from.js": function node_modules_coreJs_es_array_fromJs(exports, module) {
+    "../../node_modules/core-js/es/array/from.js": function __node_modules_coreJs_es_array_fromJs(exports, module) {
       "use strict";
 
       require_es_string_iterator();
@@ -2467,9 +2467,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/array-species-constructor.js
+  // ../../node_modules/core-js/internals/array-species-constructor.js
   var require_array_species_constructor = __commonJS({
-    "node_modules/core-js/internals/array-species-constructor.js": function node_modules_coreJs_internals_arraySpeciesConstructorJs(exports, module) {
+    "../../node_modules/core-js/internals/array-species-constructor.js": function __node_modules_coreJs_internals_arraySpeciesConstructorJs(exports, module) {
       "use strict";
 
       var isArray = require_is_array();
@@ -2492,9 +2492,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/array-species-create.js
+  // ../../node_modules/core-js/internals/array-species-create.js
   var require_array_species_create = __commonJS({
-    "node_modules/core-js/internals/array-species-create.js": function node_modules_coreJs_internals_arraySpeciesCreateJs(exports, module) {
+    "../../node_modules/core-js/internals/array-species-create.js": function __node_modules_coreJs_internals_arraySpeciesCreateJs(exports, module) {
       "use strict";
 
       var arraySpeciesConstructor = require_array_species_constructor();
@@ -2504,9 +2504,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/array-iteration.js
+  // ../../node_modules/core-js/internals/array-iteration.js
   var require_array_iteration = __commonJS({
-    "node_modules/core-js/internals/array-iteration.js": function node_modules_coreJs_internals_arrayIterationJs(exports, module) {
+    "../../node_modules/core-js/internals/array-iteration.js": function __node_modules_coreJs_internals_arrayIterationJs(exports, module) {
       "use strict";
 
       var bind = require_function_bind_context();
@@ -2589,9 +2589,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/add-to-unscopables.js
+  // ../../node_modules/core-js/internals/add-to-unscopables.js
   var require_add_to_unscopables = __commonJS({
-    "node_modules/core-js/internals/add-to-unscopables.js": function node_modules_coreJs_internals_addToUnscopablesJs(exports, module) {
+    "../../node_modules/core-js/internals/add-to-unscopables.js": function __node_modules_coreJs_internals_addToUnscopablesJs(exports, module) {
       "use strict";
 
       var wellKnownSymbol = require_well_known_symbol();
@@ -2611,9 +2611,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/modules/es.array.find.js
+  // ../../node_modules/core-js/modules/es.array.find.js
   var require_es_array_find = __commonJS({
-    "node_modules/core-js/modules/es.array.find.js": function node_modules_coreJs_modules_esArrayFindJs() {
+    "../../node_modules/core-js/modules/es.array.find.js": function __node_modules_coreJs_modules_esArrayFindJs() {
       "use strict";
 
       var $ = require_export();
@@ -2637,9 +2637,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/entry-unbind.js
+  // ../../node_modules/core-js/internals/entry-unbind.js
   var require_entry_unbind = __commonJS({
-    "node_modules/core-js/internals/entry-unbind.js": function node_modules_coreJs_internals_entryUnbindJs(exports, module) {
+    "../../node_modules/core-js/internals/entry-unbind.js": function __node_modules_coreJs_internals_entryUnbindJs(exports, module) {
       "use strict";
 
       var globalThis2 = require_global_this();
@@ -2650,9 +2650,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/es/array/find.js
+  // ../../node_modules/core-js/es/array/find.js
   var require_find = __commonJS({
-    "node_modules/core-js/es/array/find.js": function node_modules_coreJs_es_array_findJs(exports, module) {
+    "../../node_modules/core-js/es/array/find.js": function __node_modules_coreJs_es_array_findJs(exports, module) {
       "use strict";
 
       require_es_array_find();
@@ -2661,9 +2661,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/modules/es.array.find-index.js
+  // ../../node_modules/core-js/modules/es.array.find-index.js
   var require_es_array_find_index = __commonJS({
-    "node_modules/core-js/modules/es.array.find-index.js": function node_modules_coreJs_modules_esArrayFindIndexJs() {
+    "../../node_modules/core-js/modules/es.array.find-index.js": function __node_modules_coreJs_modules_esArrayFindIndexJs() {
       "use strict";
 
       var $ = require_export();
@@ -2687,9 +2687,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/es/array/find-index.js
+  // ../../node_modules/core-js/es/array/find-index.js
   var require_find_index = __commonJS({
-    "node_modules/core-js/es/array/find-index.js": function node_modules_coreJs_es_array_findIndexJs(exports, module) {
+    "../../node_modules/core-js/es/array/find-index.js": function __node_modules_coreJs_es_array_findIndexJs(exports, module) {
       "use strict";
 
       require_es_array_find_index();
@@ -2698,9 +2698,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/modules/es.array.includes.js
+  // ../../node_modules/core-js/modules/es.array.includes.js
   var require_es_array_includes = __commonJS({
-    "node_modules/core-js/modules/es.array.includes.js": function node_modules_coreJs_modules_esArrayIncludesJs() {
+    "../../node_modules/core-js/modules/es.array.includes.js": function __node_modules_coreJs_modules_esArrayIncludesJs() {
       "use strict";
 
       var $ = require_export();
@@ -2726,9 +2726,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/es/array/includes.js
+  // ../../node_modules/core-js/es/array/includes.js
   var require_includes = __commonJS({
-    "node_modules/core-js/es/array/includes.js": function node_modules_coreJs_es_array_includesJs(exports, module) {
+    "../../node_modules/core-js/es/array/includes.js": function __node_modules_coreJs_es_array_includesJs(exports, module) {
       "use strict";
 
       require_es_array_includes();
@@ -2737,9 +2737,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/array-fill.js
+  // ../../node_modules/core-js/internals/array-fill.js
   var require_array_fill = __commonJS({
-    "node_modules/core-js/internals/array-fill.js": function node_modules_coreJs_internals_arrayFillJs(exports, module) {
+    "../../node_modules/core-js/internals/array-fill.js": function __node_modules_coreJs_internals_arrayFillJs(exports, module) {
       "use strict";
 
       var toObject = require_to_object();
@@ -2758,9 +2758,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/modules/es.array.fill.js
+  // ../../node_modules/core-js/modules/es.array.fill.js
   var require_es_array_fill = __commonJS({
-    "node_modules/core-js/modules/es.array.fill.js": function node_modules_coreJs_modules_esArrayFillJs() {
+    "../../node_modules/core-js/modules/es.array.fill.js": function __node_modules_coreJs_modules_esArrayFillJs() {
       "use strict";
 
       var $ = require_export();
@@ -2776,9 +2776,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/es/array/fill.js
+  // ../../node_modules/core-js/es/array/fill.js
   var require_fill = __commonJS({
-    "node_modules/core-js/es/array/fill.js": function node_modules_coreJs_es_array_fillJs(exports, module) {
+    "../../node_modules/core-js/es/array/fill.js": function __node_modules_coreJs_es_array_fillJs(exports, module) {
       "use strict";
 
       require_es_array_fill();
@@ -2787,9 +2787,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/is-regexp.js
+  // ../../node_modules/core-js/internals/is-regexp.js
   var require_is_regexp = __commonJS({
-    "node_modules/core-js/internals/is-regexp.js": function node_modules_coreJs_internals_isRegexpJs(exports, module) {
+    "../../node_modules/core-js/internals/is-regexp.js": function __node_modules_coreJs_internals_isRegexpJs(exports, module) {
       "use strict";
 
       var isObject = require_is_object();
@@ -2803,9 +2803,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/not-a-regexp.js
+  // ../../node_modules/core-js/internals/not-a-regexp.js
   var require_not_a_regexp = __commonJS({
-    "node_modules/core-js/internals/not-a-regexp.js": function node_modules_coreJs_internals_notARegexpJs(exports, module) {
+    "../../node_modules/core-js/internals/not-a-regexp.js": function __node_modules_coreJs_internals_notARegexpJs(exports, module) {
       "use strict";
 
       var isRegExp = require_is_regexp();
@@ -2819,9 +2819,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/correct-is-regexp-logic.js
+  // ../../node_modules/core-js/internals/correct-is-regexp-logic.js
   var require_correct_is_regexp_logic = __commonJS({
-    "node_modules/core-js/internals/correct-is-regexp-logic.js": function node_modules_coreJs_internals_correctIsRegexpLogicJs(exports, module) {
+    "../../node_modules/core-js/internals/correct-is-regexp-logic.js": function __node_modules_coreJs_internals_correctIsRegexpLogicJs(exports, module) {
       "use strict";
 
       var wellKnownSymbol = require_well_known_symbol();
@@ -2841,9 +2841,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/modules/es.string.includes.js
+  // ../../node_modules/core-js/modules/es.string.includes.js
   var require_es_string_includes = __commonJS({
-    "node_modules/core-js/modules/es.string.includes.js": function node_modules_coreJs_modules_esStringIncludesJs() {
+    "../../node_modules/core-js/modules/es.string.includes.js": function __node_modules_coreJs_modules_esStringIncludesJs() {
       "use strict";
 
       var $ = require_export();
@@ -2865,9 +2865,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/es/string/includes.js
+  // ../../node_modules/core-js/es/string/includes.js
   var require_includes2 = __commonJS({
-    "node_modules/core-js/es/string/includes.js": function node_modules_coreJs_es_string_includesJs(exports, module) {
+    "../../node_modules/core-js/es/string/includes.js": function __node_modules_coreJs_es_string_includesJs(exports, module) {
       "use strict";
 
       require_es_string_includes();
@@ -2876,9 +2876,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/modules/es.string.starts-with.js
+  // ../../node_modules/core-js/modules/es.string.starts-with.js
   var require_es_string_starts_with = __commonJS({
-    "node_modules/core-js/modules/es.string.starts-with.js": function node_modules_coreJs_modules_esStringStartsWithJs() {
+    "../../node_modules/core-js/modules/es.string.starts-with.js": function __node_modules_coreJs_modules_esStringStartsWithJs() {
       "use strict";
 
       var $ = require_export();
@@ -2913,9 +2913,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/es/string/starts-with.js
+  // ../../node_modules/core-js/es/string/starts-with.js
   var require_starts_with = __commonJS({
-    "node_modules/core-js/es/string/starts-with.js": function node_modules_coreJs_es_string_startsWithJs(exports, module) {
+    "../../node_modules/core-js/es/string/starts-with.js": function __node_modules_coreJs_es_string_startsWithJs(exports, module) {
       "use strict";
 
       require_es_string_starts_with();
@@ -2924,9 +2924,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/modules/es.string.ends-with.js
+  // ../../node_modules/core-js/modules/es.string.ends-with.js
   var require_es_string_ends_with = __commonJS({
-    "node_modules/core-js/modules/es.string.ends-with.js": function node_modules_coreJs_modules_esStringEndsWithJs() {
+    "../../node_modules/core-js/modules/es.string.ends-with.js": function __node_modules_coreJs_modules_esStringEndsWithJs() {
       "use strict";
 
       var $ = require_export();
@@ -2963,9 +2963,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/es/string/ends-with.js
+  // ../../node_modules/core-js/es/string/ends-with.js
   var require_ends_with = __commonJS({
-    "node_modules/core-js/es/string/ends-with.js": function node_modules_coreJs_es_string_endsWithJs(exports, module) {
+    "../../node_modules/core-js/es/string/ends-with.js": function __node_modules_coreJs_es_string_endsWithJs(exports, module) {
       "use strict";
 
       require_es_string_ends_with();
@@ -2974,9 +2974,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/string-repeat.js
+  // ../../node_modules/core-js/internals/string-repeat.js
   var require_string_repeat = __commonJS({
-    "node_modules/core-js/internals/string-repeat.js": function node_modules_coreJs_internals_stringRepeatJs(exports, module) {
+    "../../node_modules/core-js/internals/string-repeat.js": function __node_modules_coreJs_internals_stringRepeatJs(exports, module) {
       "use strict";
 
       var toIntegerOrInfinity = require_to_integer_or_infinity();
@@ -2995,9 +2995,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/string-pad.js
+  // ../../node_modules/core-js/internals/string-pad.js
   var require_string_pad = __commonJS({
-    "node_modules/core-js/internals/string-pad.js": function node_modules_coreJs_internals_stringPadJs(exports, module) {
+    "../../node_modules/core-js/internals/string-pad.js": function __node_modules_coreJs_internals_stringPadJs(exports, module) {
       "use strict";
 
       var uncurryThis = require_function_uncurry_this();
@@ -3034,9 +3034,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/string-pad-webkit-bug.js
+  // ../../node_modules/core-js/internals/string-pad-webkit-bug.js
   var require_string_pad_webkit_bug = __commonJS({
-    "node_modules/core-js/internals/string-pad-webkit-bug.js": function node_modules_coreJs_internals_stringPadWebkitBugJs(exports, module) {
+    "../../node_modules/core-js/internals/string-pad-webkit-bug.js": function __node_modules_coreJs_internals_stringPadWebkitBugJs(exports, module) {
       "use strict";
 
       var userAgent = require_environment_user_agent();
@@ -3044,9 +3044,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/modules/es.string.pad-start.js
+  // ../../node_modules/core-js/modules/es.string.pad-start.js
   var require_es_string_pad_start = __commonJS({
-    "node_modules/core-js/modules/es.string.pad-start.js": function node_modules_coreJs_modules_esStringPadStartJs() {
+    "../../node_modules/core-js/modules/es.string.pad-start.js": function __node_modules_coreJs_modules_esStringPadStartJs() {
       "use strict";
 
       var $ = require_export();
@@ -3064,9 +3064,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/es/string/pad-start.js
+  // ../../node_modules/core-js/es/string/pad-start.js
   var require_pad_start = __commonJS({
-    "node_modules/core-js/es/string/pad-start.js": function node_modules_coreJs_es_string_padStartJs(exports, module) {
+    "../../node_modules/core-js/es/string/pad-start.js": function __node_modules_coreJs_es_string_padStartJs(exports, module) {
       "use strict";
 
       require_es_string_pad_start();
@@ -3075,9 +3075,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/modules/es.string.repeat.js
+  // ../../node_modules/core-js/modules/es.string.repeat.js
   var require_es_string_repeat = __commonJS({
-    "node_modules/core-js/modules/es.string.repeat.js": function node_modules_coreJs_modules_esStringRepeatJs() {
+    "../../node_modules/core-js/modules/es.string.repeat.js": function __node_modules_coreJs_modules_esStringRepeatJs() {
       "use strict";
 
       var $ = require_export();
@@ -3091,9 +3091,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/es/string/repeat.js
+  // ../../node_modules/core-js/es/string/repeat.js
   var require_repeat = __commonJS({
-    "node_modules/core-js/es/string/repeat.js": function node_modules_coreJs_es_string_repeatJs(exports, module) {
+    "../../node_modules/core-js/es/string/repeat.js": function __node_modules_coreJs_es_string_repeatJs(exports, module) {
       "use strict";
 
       require_es_string_repeat();
@@ -3102,9 +3102,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/internals/number-is-finite.js
+  // ../../node_modules/core-js/internals/number-is-finite.js
   var require_number_is_finite = __commonJS({
-    "node_modules/core-js/internals/number-is-finite.js": function node_modules_coreJs_internals_numberIsFiniteJs(exports, module) {
+    "../../node_modules/core-js/internals/number-is-finite.js": function __node_modules_coreJs_internals_numberIsFiniteJs(exports, module) {
       "use strict";
 
       var globalThis2 = require_global_this();
@@ -3115,9 +3115,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/modules/es.number.is-finite.js
+  // ../../node_modules/core-js/modules/es.number.is-finite.js
   var require_es_number_is_finite = __commonJS({
-    "node_modules/core-js/modules/es.number.is-finite.js": function node_modules_coreJs_modules_esNumberIsFiniteJs() {
+    "../../node_modules/core-js/modules/es.number.is-finite.js": function __node_modules_coreJs_modules_esNumberIsFiniteJs() {
       "use strict";
 
       var $ = require_export();
@@ -3131,9 +3131,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/es/number/is-finite.js
+  // ../../node_modules/core-js/es/number/is-finite.js
   var require_is_finite = __commonJS({
-    "node_modules/core-js/es/number/is-finite.js": function node_modules_coreJs_es_number_isFiniteJs(exports, module) {
+    "../../node_modules/core-js/es/number/is-finite.js": function __node_modules_coreJs_es_number_isFiniteJs(exports, module) {
       "use strict";
 
       require_es_number_is_finite();
@@ -3142,9 +3142,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/modules/es.number.is-nan.js
+  // ../../node_modules/core-js/modules/es.number.is-nan.js
   var require_es_number_is_nan = __commonJS({
-    "node_modules/core-js/modules/es.number.is-nan.js": function node_modules_coreJs_modules_esNumberIsNanJs() {
+    "../../node_modules/core-js/modules/es.number.is-nan.js": function __node_modules_coreJs_modules_esNumberIsNanJs() {
       "use strict";
 
       var $ = require_export();
@@ -3159,9 +3159,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/core-js/es/number/is-nan.js
+  // ../../node_modules/core-js/es/number/is-nan.js
   var require_is_nan = __commonJS({
-    "node_modules/core-js/es/number/is-nan.js": function node_modules_coreJs_es_number_isNanJs(exports, module) {
+    "../../node_modules/core-js/es/number/is-nan.js": function __node_modules_coreJs_es_number_isNanJs(exports, module) {
       "use strict";
 
       require_es_number_is_nan();
@@ -3170,9 +3170,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
   });
 
-  // node_modules/qrcode-generator/qrcode.js
+  // ../../node_modules/qrcode-generator/qrcode.js
   var require_qrcode = __commonJS({
-    "node_modules/qrcode-generator/qrcode.js": function node_modules_qrcodeGenerator_qrcodeJs(exports, module) {
+    "../../node_modules/qrcode-generator/qrcode.js": function __node_modules_qrcodeGenerator_qrcodeJs(exports, module) {
       var qrcode2 = function () {
         var qrcode3 = function qrcode3(typeNumber, errorCorrectionLevel) {
           var PAD0 = 236;
@@ -4902,6 +4902,7 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
 
   // src/js/lib/i18n-en.js
   var EN = {
+    "Volume indisponível nesta TV": "Volume control unavailable on this TV",
     "Página anterior": "Previous page",
     "Automático · direto primeiro": "Auto · direct first",
     "Rebufferizações": "Rebuffers and total wait",
@@ -4968,7 +4969,7 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     "Esse título ainda não tem página no Stremio.": "This title doesn't have a Stremio page yet.",
     "Não foi possível carregar este perfil.": "Couldn't load this profile.",
     "Controle pelo celular": "Phone remote",
-    "O controle pelo celular não está rodando. Feche o app e abra de novo pelo TizenBrew.": "The phone remote isn't running. Close the app and open it again from TizenBrew.",
+    "O controle pelo celular não está rodando. Feche o app e abra de novo no webOS.": "The phone remote isn't running. Close the app and open it again from webOS.",
     "Aponte a câmera do celular para o código": "Point your phone's camera at the code",
     "Ou abra no navegador do celular (mesmo Wi-Fi):": "Or open this in your phone's browser (same Wi-Fi):",
     "PIN: {pin}": "PIN: {pin}",
@@ -5925,8 +5926,8 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     "Mostra as últimas buscas na tela de busca": "Shows your last searches on the search screen",
     "No fim deste vídeo": "At the end of this video",
     "Novo PIN (4 a 8 números)": "New PIN (4 to 8 digits)",
-    "Não funciona: o serviço da TV não respondeu. Feche o app e abra de novo pelo TizenBrew.": "Not working: the TV service did not answer. Close the app and open it again from TizenBrew.",
-    "O player da Samsung (AVPlay) não carregou nesta TV, então o app usa o do navegador e não consegue trocar o áudio. Feche o app e abra de novo pelo TizenBrew; se continuar, avise.": "The Samsung player (AVPlay) did not load on this TV, so the app uses the browser one and cannot switch audio. Close the app and open it again from TizenBrew; if it stays like this, let us know.",
+    "Não funciona: o serviço da TV não respondeu. Feche o app e abra de novo no webOS.": "Not working: the TV service did not answer. Close the app and open it again from webOS.",
+    "O player da Samsung (AVPlay) não carregou nesta TV, então o app usa o do navegador e não consegue trocar o áudio. Feche o app e abra de novo no webOS; se continuar, avise.": "The Samsung player (AVPlay) did not load on this TV, so the app uses the browser one and cannot switch audio. Close the app and open it again from webOS; if it stays like this, let us know.",
     "O vídeo para em {n} minutos": "The video stops in {n} minutes",
     "O vídeo para no fim deste episódio": "The video stops at the end of this episode",
     "Ou abra": "Or open",
@@ -6579,6 +6580,7 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
 
   // src/js/lib/i18n-ar.js
   var AR = {
+    "Volume indisponível nesta TV": "التحكم بمستوى الصوت غير متاح على هذا التلفزيون",
     "Página anterior": "الصفحة السابقة",
     "Automático · direto primeiro": "تلقائي · تشغيل مباشر أولاً",
     "Rebufferizações": "مرات إعادة التخزين ومدتها",
@@ -6645,7 +6647,7 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     "Esse título ainda não tem página no Stremio.": "لا توجد صفحة لهذا العنوان في Stremio بعد.",
     "Não foi possível carregar este perfil.": "تعذّر تحميل هذا الملف الشخصي.",
     "Controle pelo celular": "التحكم بالهاتف",
-    "O controle pelo celular não está rodando. Feche o app e abra de novo pelo TizenBrew.": "التحكم بالهاتف لا يعمل. أغلق التطبيق وافتحه مرة أخرى من TizenBrew.",
+    "O controle pelo celular não está rodando. Feche o app e abra de novo no webOS.": "التحكم بالهاتف لا يعمل. أغلق التطبيق وافتحه مرة أخرى من webOS.",
     "Aponte a câmera do celular para o código": "وجّه كاميرا الهاتف نحو الرمز",
     "Ou abra no navegador do celular (mesmo Wi-Fi):": "أو افتح هذا العنوان في متصفح الهاتف (نفس شبكة Wi-Fi):",
     "PIN: {pin}": "الرمز السري: {pin}",
@@ -7602,8 +7604,8 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     "Mostra as últimas buscas na tela de busca": "يعرض آخر عمليات البحث في شاشة البحث",
     "No fim deste vídeo": "في نهاية هالفيديو",
     "Novo PIN (4 a 8 números)": "رقم سري جديد (من 4 إلى 8 أرقام)",
-    "Não funciona: o serviço da TV não respondeu. Feche o app e abra de novo pelo TizenBrew.": "ما يشتغل: خدمة التلفزيون ما ردّت. سكّر التطبيق وافتحه من TizenBrew من جديد.",
-    "O player da Samsung (AVPlay) não carregou nesta TV, então o app usa o do navegador e não consegue trocar o áudio. Feche o app e abra de novo pelo TizenBrew; se continuar, avise.": "مشغّل سامسونج (AVPlay) ما اشتغل في هالتلفزيون، فالتطبيق يستخدم مشغّل المتصفح وما يقدر يغيّر الصوت. سكّر التطبيق وافتحه من TizenBrew من جديد، وإذا استمر قول لنا.",
+    "Não funciona: o serviço da TV não respondeu. Feche o app e abra de novo no webOS.": "ما يشتغل: خدمة التلفزيون ما ردّت. سكّر التطبيق وافتحه من webOS من جديد.",
+    "O player da Samsung (AVPlay) não carregou nesta TV, então o app usa o do navegador e não consegue trocar o áudio. Feche o app e abra de novo no webOS; se continuar, avise.": "مشغّل سامسونج (AVPlay) ما اشتغل في هالتلفزيون، فالتطبيق يستخدم مشغّل المتصفح وما يقدر يغيّر الصوت. سكّر التطبيق وافتحه من webOS من جديد، وإذا استمر قول لنا.",
     "O vídeo para em {n} minutos": "الفيديو بيوقف بعد {n} دقيقة",
     "O vídeo para no fim deste episódio": "الفيديو بيوقف في نهاية هالحلقة",
     "Ou abra": "أو افتح",
@@ -9825,6 +9827,117 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
   // src/js/lib/phone.js
   var import_qrcode_generator = __toESM(require_qrcode(), 1);
 
+  // src/js/lib/luna.js
+  var pending = /* @__PURE__ */new Set();
+  function hasLuna() {
+    return typeof window.PalmServiceBridge === "function";
+  }
+  function luna(service, method, params) {
+    return new Promise(function (resolve2, reject) {
+      if (!hasLuna()) return reject(new Error("Luna indisponível"));
+      var bridge = new window.PalmServiceBridge();
+      pending.add(bridge);
+      bridge.onservicecallback = function (msg) {
+        pending.delete(bridge);
+        var res;
+        try {
+          res = JSON.parse(msg);
+        } catch (e) {
+          return reject(new Error("Resposta Luna inválida"));
+        }
+        if (res && res.returnValue === false) {
+          var err = new Error(service + "/" + method + ": " + (res.errorText || res.errorCode || "falhou"));
+          err.result = res;
+          reject(err);
+        } else resolve2(res);
+      };
+      bridge.call(service.replace(/\/$/, "") + "/" + method, JSON.stringify(params || {}));
+    });
+  }
+  function platformBack() {
+    try {
+      if (window.Stremio7MAndroid) return window.Stremio7MAndroid.exit();
+      if (window.tizen && window.tizen.application) return window.tizen.application.getCurrentApplication().exit();
+      if (window.webOSSystem && window.webOSSystem.platformBack) return window.webOSSystem.platformBack();
+      if (window.PalmSystem && window.PalmSystem.platformBack) return window.PalmSystem.platformBack();
+    } catch (e) {}
+    window.close();
+  }
+  function getTvIp() {
+    if (window.Stremio7MAndroid) {
+      var ip = window.Stremio7MAndroid.ip();
+      return ip ? Promise.resolve(ip) : Promise.reject(new Error("Sem IP"));
+    }
+    if (!hasLuna()) return tizenIp();
+    return luna("luna://com.webos.service.connectionmanager", "getStatus", {}).then(function (r) {
+      var w = r.wired && r.wired.ipAddress || r.wifi && r.wifi.ipAddress;
+      if (!w) throw new Error("Sem IP");
+      return w;
+    });
+  }
+  function deviceInfo() {
+    var pi = window.webapis && window.webapis.productinfo;
+    if (pi) {
+      return Promise.resolve({
+        modelName: pi.getRealModel ? pi.getRealModel() : pi.getModel(),
+        firmwareVersion: pi.getFirmware(),
+        sdkVersion: "",
+        platform: "Tizen"
+      });
+    }
+    if (isTizen()) return Promise.resolve({
+      modelName: "Samsung",
+      firmwareVersion: "",
+      sdkVersion: ""
+    });
+    if (isAndroid()) {
+      var a = window.Stremio7MAndroid;
+      return Promise.resolve({
+        modelName: a ? a.model() : "Android TV",
+        firmwareVersion: a ? "APK " + a.version() : "",
+        sdkVersion: "",
+        platform: "Android"
+      });
+    }
+    return luna("luna://com.webos.service.tv.systemproperty", "getSystemInfo", {
+      keys: ["modelName", "firmwareVersion", "sdkVersion"]
+    });
+  }
+  function tizenIp() {
+    try {
+      var net = window.webapis && window.webapis.network;
+      var ip = net && net.getIp && net.getIp();
+      if (ip) return Promise.resolve(ip);
+    } catch (e) {}
+    var RTC = window.RTCPeerConnection || window.webkitRTCPeerConnection;
+    if (!RTC) return Promise.reject(new Error("Sem IP"));
+    return new Promise(function (resolve2, reject) {
+      var pc = new RTC({
+        iceServers: []
+      });
+      var done = function done(fn, v) {
+        try {
+          pc.close();
+        } catch (e) {}
+        fn(v);
+      };
+      var timer2 = setTimeout(function () {
+        return done(reject, new Error("Sem IP"));
+      }, 3e3);
+      pc.onicecandidate = function (e) {
+        var m = e && e.candidate && /(\d+\.\d+\.\d+\.\d+)/.exec(e.candidate.candidate);
+        if (m && !/^(0\.|127\.)/.test(m[1])) {
+          clearTimeout(timer2);
+          done(resolve2, m[1]);
+        }
+      };
+      pc.createDataChannel("ip");
+      pc.createOffer(function (o) {
+        return pc.setLocalDescription(o, function () {}, function () {});
+      }, function () {});
+    });
+  }
+
   // src/js/views/profiles.js
   var SESSION_PICKED = "kai.profilePicked";
   var SESSION_NEW = "kai.newProfile";
@@ -11524,48 +11637,55 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     searchHandler = fn;
   }
   function handle(ev) {
-    if (ev.type === "key") fireKey(ev.code);else if (ev.type === "text") typeText(ev.text, ev.submit);else if (ev.type === "search" && searchHandler && ev.text) searchHandler(ev.text);else if (ev.type === "seek" && seekHandler) seekHandler(ev.to);else if (ev.type === "open" && openHandler && ev.item) openHandler(ev);else if (ev.type === "keys" && keysHandler && ev.keys) keysHandler(ev.keys);else if (ev.type === "restore" && restoreHandler) restoreHandler();
+    if (ev.type === "volume") {
+      var method = ev.action === "up" ? "volumeUp" : ev.action === "down" ? "volumeDown" : "setMuted";
+      var params = method === "setMuted" ? {
+        muted: ev.action === "mute"
+      } : {};
+      luna("luna://com.webos.audio", method, params).catch(function () {
+        return toast(t("Volume indisponível nesta TV"));
+      });
+    } else if (ev.type === "key") fireKey(ev.code);else if (ev.type === "text") typeText(ev.text, ev.submit);else if (ev.type === "search" && searchHandler && ev.text) searchHandler(ev.text);else if (ev.type === "seek" && seekHandler) seekHandler(ev.to);else if (ev.type === "open" && openHandler && ev.item) openHandler(ev);else if (ev.type === "keys" && keysHandler && ev.keys) keysHandler(ev.keys);else if (ev.type === "restore" && restoreHandler) restoreHandler();
   }
   function poll(wait2) {
     setTimeout(function () {
       request2(BASE2 + "/api/events?since=" + last, 35e3).then(function (r) {
         if (r) {
+          if (!svcVersion) request2(BASE2 + "/api/info", 3e3).then(applyInfo).catch(function () {});
           (r.events || []).forEach(handle);
           last = r.last || last;
         }
         poll(0);
       }).catch(function () {
-        return poll(Math.min((wait2 || 2e3) * 2, 6e4));
+        if (serviceBridge && serviceBridge.cancel) serviceBridge.cancel();
+        serviceBridge = null;
+        svcVersion = 0;
+        startService();
+        poll(Math.min((wait2 || 2e3) * 2, 6e4));
       });
     }, wait2);
   }
+  var serviceBridge = null;
   function startService() {
+    if (serviceBridge) return true;
+    if (typeof window.PalmServiceBridge !== "function") return false;
     try {
-      if (window.tizen && window.tizen.application && !/^https?:/.test(location.protocol)) {
-        var pkg = window.tizen.application.getCurrentApplication().appInfo.packageId;
-        window.tizen.application.launchAppControl(new window.tizen.ApplicationControl("http://tizen.org/appcontrol/operation/service"), pkg + ".Service", function () {}, function () {});
-        return true;
-      }
-    } catch (e) {}
-    var m = location.pathname.match(/\/module\/([^/]+)\//);
-    if (!m || typeof WebSocket === "undefined") return false;
-    try {
-      var ws = new WebSocket("ws://127.0.0.1:8081");
-      ws.onopen = function () {
-        ws.send(JSON.stringify({
-          type: 6,
-          payload: {
-            fullName: decodeURIComponent(m[1]),
-            serviceFile: "dist/remote-service.js"
-          }
-        }));
-        setTimeout(function () {
-          return ws.close();
-        }, 1e3);
+      var bridge = new window.PalmServiceBridge();
+      serviceBridge = bridge;
+      bridge.onservicecallback = function (raw) {
+        try {
+          var response = JSON.parse(raw);
+          if (!response.returnValue) serviceBridge = null;
+        } catch (e) {
+          serviceBridge = null;
+        }
       };
-      ws.onerror = function () {};
+      bridge.call("luna://com.stremio.sevenm.service/connect", JSON.stringify({
+        subscribe: true
+      }));
       return true;
     } catch (e) {
+      serviceBridge = null;
       return false;
     }
   }
@@ -11582,30 +11702,17 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
   function start() {
     if (started) return;
     started = true;
-    request2(BASE2 + "/api/info", 3e3).then(function (r) {
-      applyInfo(r);
-      if (svcVersion < 20) {
-        request2(BASE2 + "/api/exit", 3e3).then(function () {
-          return setTimeout(function () {
-            startService();
-            setTimeout(function () {
-              return request2(BASE2 + "/api/info", 4e3).then(applyInfo).catch(function () {});
-            }, 5e3);
-          }, 1500);
-        }, function () {});
-      }
-    }).catch(function () {
-      setTimeout(function () {
-        request2(BASE2 + "/api/info", 4e3).then(applyInfo).catch(function () {
-          startService();
-          setTimeout(function () {
-            return request2(BASE2 + "/api/info", 4e3).then(applyInfo).catch(function () {});
-          }, 5e3);
-        });
-      }, 15e3);
-    }).then(function () {
-      return poll(0);
+    startService();
+    window.addEventListener("pagehide", function () {
+      if (serviceBridge && serviceBridge.cancel) serviceBridge.cancel();
+      serviceBridge = null;
     });
+    window.addEventListener("pageshow", startService);
+    setTimeout(function () {
+      request2(BASE2 + "/api/info", 4e3).then(applyInfo).catch(function () {}).then(function () {
+        return poll(0);
+      });
+    }, 500);
   }
   function info2() {
     var get5 = function get5() {
@@ -11633,141 +11740,6 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     qr.make();
     var cell = Math.max(2, Math.floor(size / (qr.getModuleCount() + 8)));
     return qr.createDataURL(cell, cell * 4);
-  }
-
-  // src/js/lib/luna.js
-  var pending = /* @__PURE__ */new Set();
-  function hasLuna() {
-    return typeof window.PalmServiceBridge === "function";
-  }
-  function luna(service, method, params) {
-    return new Promise(function (resolve2, reject) {
-      if (!hasLuna()) return reject(new Error("Luna indisponível"));
-      var bridge = new window.PalmServiceBridge();
-      pending.add(bridge);
-      bridge.onservicecallback = function (msg) {
-        pending.delete(bridge);
-        var res;
-        try {
-          res = JSON.parse(msg);
-        } catch (e) {
-          return reject(new Error("Resposta Luna inválida"));
-        }
-        if (res && res.returnValue === false) {
-          var err = new Error(service + "/" + method + ": " + (res.errorText || res.errorCode || "falhou"));
-          err.result = res;
-          reject(err);
-        } else resolve2(res);
-      };
-      bridge.call(service.replace(/\/$/, "") + "/" + method, JSON.stringify(params || {}));
-    });
-  }
-  function platformBack() {
-    try {
-      if (window.Stremio7MAndroid) return window.Stremio7MAndroid.exit();
-      if (window.tizen && window.tizen.application) return window.tizen.application.getCurrentApplication().exit();
-      if (window.webOSSystem && window.webOSSystem.platformBack) return window.webOSSystem.platformBack();
-      if (window.PalmSystem && window.PalmSystem.platformBack) return window.PalmSystem.platformBack();
-    } catch (e) {}
-    window.close();
-  }
-  function getTvIp() {
-    if (window.Stremio7MAndroid) {
-      var ip = window.Stremio7MAndroid.ip();
-      return ip ? Promise.resolve(ip) : Promise.reject(new Error("Sem IP"));
-    }
-    if (!hasLuna()) return tizenIp();
-    return luna("luna://com.webos.service.connectionmanager", "getStatus", {}).then(function (r) {
-      var w = r.wired && r.wired.ipAddress || r.wifi && r.wifi.ipAddress;
-      if (!w) throw new Error("Sem IP");
-      return w;
-    });
-  }
-  function deviceInfo() {
-    var pi = window.webapis && window.webapis.productinfo;
-    if (pi) {
-      return Promise.resolve({
-        modelName: pi.getRealModel ? pi.getRealModel() : pi.getModel(),
-        firmwareVersion: pi.getFirmware(),
-        sdkVersion: "",
-        platform: "Tizen"
-      });
-    }
-    if (isTizen()) return Promise.resolve({
-      modelName: "Samsung",
-      firmwareVersion: "",
-      sdkVersion: ""
-    });
-    if (isAndroid()) {
-      var a = window.Stremio7MAndroid;
-      return Promise.resolve({
-        modelName: a ? a.model() : "Android TV",
-        firmwareVersion: a ? "APK " + a.version() : "",
-        sdkVersion: "",
-        platform: "Android"
-      });
-    }
-    return luna("luna://com.webos.service.tv.systemproperty", "getSystemInfo", {
-      keys: ["modelName", "firmwareVersion", "sdkVersion"]
-    });
-  }
-  function tizenIp() {
-    try {
-      var net = window.webapis && window.webapis.network;
-      var ip = net && net.getIp && net.getIp();
-      if (ip) return Promise.resolve(ip);
-    } catch (e) {}
-    var RTC = window.RTCPeerConnection || window.webkitRTCPeerConnection;
-    if (!RTC) return Promise.reject(new Error("Sem IP"));
-    return new Promise(function (resolve2, reject) {
-      var pc = new RTC({
-        iceServers: []
-      });
-      var done = function done(fn, v) {
-        try {
-          pc.close();
-        } catch (e) {}
-        fn(v);
-      };
-      var timer2 = setTimeout(function () {
-        return done(reject, new Error("Sem IP"));
-      }, 3e3);
-      pc.onicecandidate = function (e) {
-        var m = e && e.candidate && /(\d+\.\d+\.\d+\.\d+)/.exec(e.candidate.candidate);
-        if (m && !/^(0\.|127\.)/.test(m[1])) {
-          clearTimeout(timer2);
-          done(resolve2, m[1]);
-        }
-      };
-      pc.createDataChannel("ip");
-      pc.createOffer(function (o) {
-        return pc.setLocalDescription(o, function () {}, function () {});
-      }, function () {});
-    });
-  }
-  var HEAVY = /netflix|youtube|amazon|primevideo|disney|hbo|\.max\b|globoplay|spotify|twitch|plex|crunchyroll|paramount|starplus|appletv/i;
-  function closeHeavyBackgroundApps() {
-    if (!hasLuna()) return Promise.resolve([]);
-    return luna("luna://com.webos.applicationManager", "running", {}).then(function (r) {
-      var ids2 = (r && r.running || []).map(function (a) {
-        return a.id;
-      }).filter(function (id) {
-        return id && HEAVY.test(id);
-      });
-      return Promise.all(ids2.map(function (id) {
-        return luna("luna://com.webos.applicationManager", "closeByAppId", {
-          id: id
-        }).then(function () {
-          return id;
-        }).catch(function () {
-          return null;
-        });
-      })).then(function (list5) {
-        return list5.filter(Boolean);
-      });
-    }).catch(function () {
-      return [];
-    });
   }
 
   // src/js/api/debrid.js
@@ -13903,7 +13875,7 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
         bgOpacity: box2 ? 190 : 0
       },
       setSubtitleCharacterOpacity: {
-        charOpacity: 255
+        charOpacity: Math.round((s.subtitleOpacity || 100) * 255 / 100)
       }
     };
     Object.keys(calls).forEach(function (m) {
@@ -17117,7 +17089,7 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
       var retryDirect = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : false;
       stopCache();
       var limit = cacheLimitMB();
-      if (limit === -1 && videoEl.isAVPlay && !retryDirect) return rawUrl;
+      if (limit === -1 && !retryDirect) return rawUrl;
       var mb = limit === -1 ? 512 : limit;
       var useUsb = settings().cacheUseUsb === false ? "0" : "1";
       if (!viaServer && !isLive && !cacheFallbackDone && mb > 0 && serviceVersion() >= 10 && /^https?:\/\//i.test(rawUrl) && !/\.(m3u8|mpd)([?#]|$)/i.test(rawUrl)) {
@@ -17301,6 +17273,7 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
       embedded = null;
       tracksPromise = null;
       addonSubs = null;
+      disableEmbeddedSubs();
       renderer.clear();
       renderer.setOffset(0);
       currentCues = null;
@@ -17440,11 +17413,12 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
       });
       var prefSubs = (mem2.sub ? [mem2.sub] : []).concat(primarySubs);
       var prefAudio = mem2.audio ? [mem2.audio] : preferredAudioLangs();
-      var avList = videoEl.isAVPlay ? videoEl.audioTrackList().map(function (x) {
+      var nativeAudio = videoEl.isAVPlay ? videoEl.audioTrackList() : Array.from(videoEl.audioTracks || []);
+      var avList = nativeAudio.map(function (x) {
         return {
           lang: detectLang(x.language, x.label)
         };
-      }) : [];
+      });
       var audioList = avList.length > 1 ? avList : embedded ? embedded.audio.map(function (x) {
         return {
           lang: detectLang(x.lang, x.label)
@@ -17453,9 +17427,9 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
       if (!autoDone.audio && prefAudio.length && audioList.length > 1) {
         autoDone.audio = true;
         var want = prefAudio.map(lang2);
-        var avNow = videoEl.isAVPlay ? videoEl.audioTrackList().findIndex(function (x) {
+        var avNow = nativeAudio.findIndex(function (x) {
           return x.enabled;
-        }) : 0;
+        });
         var nowIdx = avNow >= 0 ? avNow : 0;
         var already = audioList[nowIdx] && want.indexOf(lang2(audioList[nowIdx].lang)) >= 0;
         if (!already) {
@@ -17493,9 +17467,37 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
           if (_ret2) return _ret2.v;
         }
       }
-      if (videoEl.isAVPlay) {
+      if (!videoEl.isAVPlay) {
+        var tracks2 = webTextTracks();
+        var _iterator2 = _createForOfIteratorHelper(prefSubs),
+          _step3;
+        try {
+          var _loop6 = function _loop6() {
+              var code = _step3.value;
+              var match = tracks2.find(function (tr) {
+                return lang2(detectLang(tr.language, tr.label)) === lang2(code);
+              });
+              if (match) {
+                autoDone.sub = true;
+                selectWebText(match);
+                return {
+                  v: void 0
+                };
+              }
+            },
+            _ret3;
+          for (_iterator2.s(); !(_step3 = _iterator2.n()).done;) {
+            _ret3 = _loop6();
+            if (_ret3) return _ret3.v;
+          }
+        } catch (err) {
+          _iterator2.e(err);
+        } finally {
+          _iterator2.f();
+        }
+      } else {
         var avText = videoEl.textTrackList();
-        var _loop6 = function _loop6() {
+        var _loop7 = function _loop7() {
             var target = lang2(prefSubs[_p]);
             var idx = avText.findIndex(function (tr) {
               var l = detectLang(tr.language, tr.label);
@@ -17509,25 +17511,24 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
               };
             }
           },
-          _ret3;
+          _ret4;
         for (var _p = 0; _p < prefSubs.length; _p++) {
-          _ret3 = _loop6();
-          if (_ret3) return _ret3.v;
+          _ret4 = _loop7();
+          if (_ret4) return _ret4.v;
         }
       }
     }
     function scheduleAudioPick() {
-      if (videoEl.isAVPlay) {
-        setTimeout(function () {
-          return alive && hasPlayed && autoPick();
-        }, 1500);
-        return;
-      }
+      var source = stream;
+      setTimeout(function () {
+        if (alive && hasPlayed && source === stream) autoPick();
+      }, 1500);
+      if (videoEl.isAVPlay || videoEl.audioTracks && videoEl.audioTracks.length) return;
       if (!preferredAudioLangs().length && !rememberedTracks().audio) return;
       if (!isAvailable()) return;
       setTimeout(function () {
-        if (alive && hasPlayed) loadEmbeddedTracks().then(function () {
-          return autoPick();
+        if (alive && hasPlayed && source === stream) loadEmbeddedTracks().then(function () {
+          return alive && source === stream && autoPick();
         });
       }, 2e4);
     }
@@ -18029,7 +18030,7 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
       var err = videoEl.error;
       log.warn("Erro de vídeo", err && err.code, err && err.message, mediaUrl);
       if (!alive) return;
-      if (videoEl.isAVPlay && !hasPlayed && !cacheSid && mediaUrl && !cacheFallbackDone && cacheLimitMB() === -1) {
+      if (!hasPlayed && !cacheSid && mediaUrl && !cacheFallbackDone && cacheLimitMB() === -1) {
         var retryUrl = makePlayUrl(mediaUrl, true);
         if (cacheSid) {
           cacheFallbackDone = true;
@@ -18254,9 +18255,6 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
       });
     }
     function freeBackgroundMemory() {
-      closeHeavyBackgroundApps().then(function (closed) {
-        return closed.length && log.info("Apps fechados em segundo plano: " + closed.join(", "));
-      });
       var home = tabView("home");
       if (home && home.freeMemory) home.freeMemory();
     }
@@ -18485,7 +18483,7 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     var copyBroken = false;
     var copyWant = 0;
     function copyOn() {
-      return !(videoEl.isAVPlay && cacheLimitMB() === -1) && settings().seekPreviewCopy === true && !copyBroken && !!mediaUrl;
+      return videoEl.videoHeight < 2e3 && settings().seekPreviewCopy === true && !copyBroken && !!mediaUrl;
     }
     function showCopy(sec, pct) {
       clearTimeout(copyFree);
@@ -18574,7 +18572,7 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     frameView.height = 180;
     frameView.className = "seek-frame";
     function grabFrame() {
-      if (framesBroken || videoEl.isAVPlay || isLive || videoEl.paused || seekTarget !== null) return;
+      if (framesBroken || videoEl.videoHeight >= 2e3 || videoEl.isAVPlay || isLive || videoEl.paused || seekTarget !== null) return;
       if (framesFor !== video) {
         frames = {};
         frameCount = 0;
@@ -18817,7 +18815,7 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
       updateTimes();
     }
     function mediaId() {
-      var id = String(videoEl.mediaId || "").trim();
+      var id = String(videoEl.mediaId || videoEl.mediaID || "").trim();
       return id && id !== "<invalid mediaId>" ? id : null;
     }
     function selectEmbeddedAudio(index2, silent) {
@@ -18840,7 +18838,7 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
         return;
       }
       var id = mediaId();
-      if (!id || !hasLuna()) return toast(available() ? t("Troca de áudio indisponível agora.") : t("Para trocar o áudio, o app precisa do player da Samsung (AVPlay), que não carregou. Veja Ajustes → Reprodução."), 6e3);
+      if (!id || !hasLuna()) return toast(t("Troca de áudio indisponível agora."), 6e3);
       luna("luna://com.webos.media", "selectTrack", {
         mediaId: id,
         type: "audio",
@@ -18856,6 +18854,11 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     var nativeOffDone = false;
     function nativeSubsOff() {
       var id = mediaId();
+      if (currentSub.kind !== "webtext" && videoEl.textTracks && videoEl.textTracks.length) {
+        webTextTracks().forEach(function (track) {
+          if (track.mode !== "disabled") track.mode = "disabled";
+        });
+      }
       if (!id || !hasLuna()) return;
       nativeOffDone = true;
       luna("luna://com.webos.media", "setSubtitleEnable", {
@@ -18864,6 +18867,7 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
       }).catch(function () {});
     }
     function selectEmbeddedSub(index2) {
+      disableEmbeddedSubs();
       renderer.clear();
       streamProgress(mediaUrl).then(function (p) {
         if (!alive) return;
@@ -19007,7 +19011,43 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
       });
       if (!videoEl.selectText(index2)) toast(t("Não foi possível ligar esta legenda."));
     }
+    function webTextTracks() {
+      return Array.from(videoEl.textTracks || []).filter(function (tr) {
+        return tr.kind === "subtitles" || tr.kind === "captions";
+      });
+    }
+    function selectWebText(track) {
+      disableEmbeddedSubs();
+      renderer.clear();
+      renderer.setOffset(0);
+      currentSub = {
+        kind: "webtext",
+        track: track
+      };
+      var draw = function draw() {
+        if (!alive || currentSub.track !== track) return;
+        var cues = Array.from(track.activeCues || []).map(function (cue) {
+          return {
+            start: cue.startTime,
+            end: cue.endTime,
+            text: sanitize(cue.text)
+          };
+        });
+        renderer.set(cues);
+        renderer.update(videoEl.currentTime);
+      };
+      webTextTracks().forEach(function (item2) {
+        if (item2 !== track) item2.mode = "disabled";
+      });
+      track.mode = "hidden";
+      track.oncuechange = draw;
+      draw();
+    }
     function disableEmbeddedSubs() {
+      if (currentSub.kind === "webtext") {
+        currentSub.track.oncuechange = null;
+        currentSub.track.mode = "disabled";
+      }
       if (videoEl.isAVPlay && currentSub.kind === "avtext") videoEl.disableText();
       var id = mediaId();
       if (id && hasLuna() && currentSub.kind === "embedded" && !currentSub.extracted) {
@@ -19065,12 +19105,12 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
       });
     }
     function audioMenu() {
-      if (videoEl.isAVPlay && videoEl.audioTrackList().length) return openAudioMenu();
+      if (videoEl.audioTracks && videoEl.audioTracks.length) return openAudioMenu();
       withTracks(openAudioMenu);
     }
     function audioName(i) {
       var av = videoEl.isAVPlay ? videoEl.audioTrackList() : [];
-      var tr = av[i] || embedded && embedded.audio[i];
+      var tr = av[i] || videoEl.audioTracks && videoEl.audioTracks[i] || embedded && embedded.audio[i];
       return tr ? trackName(tr.language || tr.lang, tr.label, i) : "#" + (i + 1);
     }
     function openAudioMenu(showAll) {
@@ -19156,6 +19196,7 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
       });
     }
     function subsMenu() {
+      if (webTextTracks().length) return openSubsMenu(false);
       withTracks(function () {
         return openSubsMenu(false);
       });
@@ -19210,7 +19251,26 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
           checked: isCur
         });
       });
-      if (!avText.length && embedded && embedded.subs.length) {
+      var webTracks = webTextTracks();
+      webTracks.forEach(function (track, index2) {
+        var lang3 = detectLang(track.language, track.label);
+        var active3 = currentSub.track === track;
+        if (!langAllowed(lang3, active3)) {
+          hiddenCount++;
+          return;
+        }
+        opts2.push({
+          label: trackName(lang3, track.label, index2),
+          sub: t("Embutida no arquivo"),
+          value: {
+            kind: "webtext",
+            track: track,
+            lang: lang3
+          },
+          checked: active3
+        });
+      });
+      if (!webTracks.length && !avText.length && embedded && embedded.subs.length) {
         embedded.subs.forEach(function (tr, i) {
           if (/PGS|VOBSUB|DVD/i.test(tr.codec || "")) return;
           var detected = detectLang(tr.lang, tr.label);
@@ -19377,6 +19437,11 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
             return;
           }
           if (v.kind === "all") return openSubsMenu(true);
+          if (v.kind === "webtext") {
+            autoDone.sub = true;
+            rememberTrack("sub", v.lang);
+            return selectWebText(v.track);
+          }
           if (v.kind === "off" || v.kind === "embedded" || v.kind === "avtext") autoDone.sub = true;
           if (v.kind === "off") rememberTrack("sub", "off");else if (v.kind === "embedded") rememberTrack("sub", embedded.subs[v.index] && embedded.subs[v.index].lang);else if (v.kind === "avtext") rememberTrack("sub", avText[v.index] && avText[v.index].language);
           if (v.kind === "off") {
@@ -19718,7 +19783,7 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
             renderer.update(videoEl.currentTime);
             checkSkip();
             updateClock();
-            if (!nativeOffDone && !(currentSub.kind === "embedded" && !currentSub.extracted)) nativeSubsOff();
+            if (!nativeOffDone && currentSub.kind !== "webtext" && !(currentSub.kind === "embedded" && !currentSub.extracted)) nativeSubsOff();
             if (currentSub.extracted) ensureSegments();
           }, 250);
           saveTimer = setInterval(function () {
@@ -22675,7 +22740,7 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
   }
   function setTileArt(row3, urls) {
     var tiles = row3 ? row3.querySelectorAll(".anime-tile .poster-wrap") : [];
-    var _loop7 = function _loop7() {
+    var _loop8 = function _loop8() {
       var url2 = urls[i];
       var wrap = tiles[i];
       if (!url2 || wrap.querySelector(".tile-art")) return 1; // continue
@@ -22692,7 +22757,7 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
       wrap.insertBefore(im, wrap.firstChild);
     };
     for (var i = 0; i < tiles.length; i++) {
-      if (_loop7()) continue;
+      if (_loop8()) continue;
     }
   }
   function AnimeView() {
@@ -22727,7 +22792,7 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     function loadNearby() {
       if (el.offsetParent === null) return;
       var limit = window.innerHeight * 2.2;
-      var _loop8 = function _loop8() {
+      var _loop9 = function _loop9() {
           var p = pending2[i];
           if (p.state) return 0; // continue
           if (p.row.getBoundingClientRect().top > limit) return 1; // break
@@ -22739,11 +22804,11 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
             loadNearby();
           });
         },
-        _ret4;
+        _ret5;
       for (var i = 0; i < pending2.length && active3 < 2; i++) {
-        _ret4 = _loop8();
-        if (_ret4 === 0) continue;
-        if (_ret4 === 1) break;
+        _ret5 = _loop9();
+        if (_ret5 === 0) continue;
+        if (_ret5 === 1) break;
       }
     }
     var s = seasonNow();
@@ -24548,7 +24613,7 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
         a: (chunk - 1) * CHUNK + 1,
         b: chunk * CHUNK
       }), chunk - 1));
-      var _loop9 = function _loop9(i) {
+      var _loop0 = function _loop0(i) {
         var c = chapters4[i];
         var here = p && p.chapterId === c.id;
         listEl.appendChild(h("div.stream", {
@@ -24568,7 +24633,7 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
         }) : null]));
       };
       for (var i = start4; i < end; i++) {
-        _loop9(i);
+        _loop0(i);
       }
       if (end < chapters4.length) listEl.appendChild(jump(t("Capítulos {a}–{b}", {
         a: end + 1,
@@ -25402,7 +25467,7 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
         a: (chunk - 1) * CHUNK2 + 1,
         b: chunk * CHUNK2
       }), chunk - 1));
-      var _loop0 = function _loop0(i) {
+      var _loop1 = function _loop1(i) {
         var c = chapters4[i];
         var here = p && p.chapterId === c.id;
         list5.appendChild(h("div.stream", {
@@ -25420,7 +25485,7 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
         }) : null]));
       };
       for (var i = start4; i < end; i++) {
-        _loop0(i);
+        _loop1(i);
       }
       if (end < chapters4.length) list5.appendChild(nav2(t("Capítulos {a}–{b}", {
         a: end + 1,
@@ -26039,7 +26104,7 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
         a: (chunk - 1) * CHUNK3 + 1,
         b: chunk * CHUNK3
       }), chunk - 1));
-      var _loop1 = function _loop1(i) {
+      var _loop10 = function _loop10(i) {
         var c = chapters4[i];
         var here = p && p.chapterId === c.id;
         var label = (c.chapter !== null && c.chapter !== void 0 ? "#" + c.chapter : t("Especial")) + (c.title ? " · " + c.title : "");
@@ -26056,7 +26121,7 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
         }) : null]));
       };
       for (var i = start4; i < end; i++) {
-        _loop1(i);
+        _loop10(i);
       }
       if (end < chapters4.length) list5.appendChild(nav2(t("Edições {a}–{b}", {
         a: end + 1,
@@ -26758,7 +26823,7 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
         a: (chunk - 1) * CHUNK4 + 1,
         b: chunk * CHUNK4
       }), chunk - 1));
-      var _loop10 = function _loop10(i) {
+      var _loop11 = function _loop11(i) {
         var c = chapters4[i];
         var read2 = p && p.chapterId === c.id;
         var title = (c.chapter !== null && c.chapter !== void 0 ? t("Cap. {n}", {
@@ -26783,7 +26848,7 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
         }) : null]));
       };
       for (var i = start4; i < end; i++) {
-        _loop10(i);
+        _loop11(i);
       }
       if (end < chapters4.length) list5.appendChild(nav2(t("Capítulos {a}–{b}", {
         a: end + 1,
@@ -31252,7 +31317,7 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     function loadNearby() {
       if (el.offsetParent === null) return;
       var limit = window.innerHeight * 2.2;
-      var _loop11 = function _loop11() {
+      var _loop12 = function _loop12() {
           var p = pending2[i];
           if (p.state) return 0; // continue
           if (p.row.getBoundingClientRect().top > limit) return 1; // break
@@ -31264,11 +31329,11 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
             loadNearby();
           });
         },
-        _ret5;
+        _ret6;
       for (var i = 0; i < pending2.length && active3 < 2; i++) {
-        _ret5 = _loop11();
-        if (_ret5 === 0) continue;
-        if (_ret5 === 1) break;
+        _ret6 = _loop12();
+        if (_ret6 === 0) continue;
+        if (_ret6 === 1) break;
       }
     }
     var grid = function grid(label, args) {
@@ -31775,7 +31840,7 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
       var lines = String(text || "").split(/\r?\n/);
       var info3 = null;
       var n = 0;
-      var _loop12 = function _loop12() {
+      var _loop13 = function _loop13() {
         var l = lines[i].trim();
         if (!l) return 1; // continue
         if (l.indexOf("#EXTINF") === 0) {
@@ -31814,7 +31879,7 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
         }
       };
       for (var i = 0; i < lines.length && n < 3e4; i++) {
-        if (_loop12()) continue;
+        if (_loop13()) continue;
       }
       c.cats = cats;
     });
@@ -32689,7 +32754,7 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     function run3() {
       if (el.offsetParent === null) return;
       var limit = window.innerHeight * 2.2;
-      var _loop13 = function _loop13() {
+      var _loop14 = function _loop14() {
           var p = pending2[i];
           if (p.state) return 0; // continue
           if (!p.row.parentNode) {
@@ -32709,11 +32774,11 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
             run3();
           });
         },
-        _ret6;
+        _ret7;
       for (var i = 0; i < pending2.length && active3 < 2; i++) {
-        _ret6 = _loop13();
-        if (_ret6 === 0) continue;
-        if (_ret6 === 1) break;
+        _ret7 = _loop14();
+        if (_ret7 === 0) continue;
+        if (_ret7 === 1) break;
       }
     }
     return {
@@ -33520,7 +33585,7 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     function loadNearby() {
       if (el.offsetParent === null) return;
       var limit = window.innerHeight * 2.2;
-      var _loop14 = function _loop14() {
+      var _loop15 = function _loop15() {
           var p = pending2[i];
           if (p.state !== "idle") return 0; // continue
           if (!p.row.parentNode) {
@@ -33536,11 +33601,11 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
             loadNearby();
           });
         },
-        _ret7;
+        _ret8;
       for (var i = 0; i < pending2.length && active3 < 2; i++) {
-        _ret7 = _loop14();
-        if (_ret7 === 0) continue;
-        if (_ret7 === 1) break;
+        _ret8 = _loop15();
+        if (_ret8 === 0) continue;
+        if (_ret8 === 1) break;
       }
     }
     var boardToken = 0;
@@ -34259,7 +34324,7 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     function loadNearby() {
       if (el.offsetParent === null) return;
       var limit = window.innerHeight * 2.2;
-      var _loop15 = function _loop15() {
+      var _loop16 = function _loop16() {
           var p = pending2[i];
           if (p.state) return 0; // continue
           if (p.row.getBoundingClientRect().top > limit) return 1; // break
@@ -34275,11 +34340,11 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
             loadNearby();
           });
         },
-        _ret8;
+        _ret9;
       for (var i = 0; i < pending2.length && active3 < 2; i++) {
-        _ret8 = _loop15();
-        if (_ret8 === 0) continue;
-        if (_ret8 === 1) break;
+        _ret9 = _loop16();
+        if (_ret9 === 0) continue;
+        if (_ret9 === 1) break;
       }
     }
     var loaded2 = false;
@@ -34430,19 +34495,17 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
   }
 
   // src/js/api/update.js
-  var REPO = "moahmmed597/7M-Samsung";
+  var REPO = "moahmmed597/Stremio-Kai-7M";
   var REPO_URL = "https://github.com/" + REPO;
-  var VERSION = "1.2.0";
-  var BUILD = "2026-12-27T08:58:12.655Z";
-  var RAW = "https://raw.githubusercontent.com/" + REPO + "/main/";
-  var PURGE = "https://purge.jsdelivr.net/gh/" + REPO + "/";
-  var FILES = ["package.json", "dist/index.html", "dist/loader.js", "dist/app.js", "dist/app.css", "dist/remote-service.js", "dist/build.json"];
+  var VERSION = "1.0.0";
+  var BUILD = "2026-12-27T20:18:28.575Z";
+  var RAW = "https://raw.githubusercontent.com/" + REPO + "/webos/";
   function latest() {
     var bust = "?t=" + Date.now();
     return Promise.all([getJSON(RAW + "dist/build.json" + bust, {
       timeout: 15e3,
       quiet: true
-    }), getJSON("https://api.github.com/repos/" + REPO + "/commits?per_page=1", {
+    }), getJSON("https://api.github.com/repos/" + REPO + "/commits?sha=webos&per_page=1", {
       timeout: 15e3,
       quiet: true
     }).catch(function () {
@@ -34467,17 +34530,8 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     });
   }
   function apply4() {
-    return Promise.all(FILES.map(function (f) {
-      return getJSON(PURGE + f, {
-        timeout: 8e3,
-        quiet: true
-      }).catch(function () {
-        return null;
-      });
-    })).then(function () {
-      window.location.reload();
-      return true;
-    });
+    window.location.reload();
+    return Promise.resolve(true);
   }
   function shouldAutoCheck() {
     var last2 = settings().lastUpdateCheck || 0;
@@ -35506,7 +35560,7 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
             direct: t("Funciona (direto)"),
             tv: t("Funciona (pelo serviço da TV)"),
             pc: t("Funciona (pelo servidor do PC)"),
-            none: t("Não funciona: o serviço da TV não respondeu. Feche o app e abra de novo pelo TizenBrew.")
+            none: t("Não funciona: o serviço da TV não respondeu. Feche o app e abra de novo no webOS.")
           }[how];
           v.textContent = how === "none" ? "✕" : "✓";
           toast(msg, 8e3);
@@ -36414,7 +36468,7 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
           clear(phoneBox);
           if (!i) {
             phoneBox.appendChild(h("div.phone-sub", {
-              text: t("O controle pelo celular não está rodando. Feche o app e abra de novo pelo TizenBrew.")
+              text: t("O controle pelo celular não está rodando. Feche o app e abra de novo no webOS.")
             }));
             return;
           }
@@ -36864,7 +36918,7 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
         var audName = (AUDIO_LANGS.find(function (x) {
           return JSON.stringify(x.value) === JSON.stringify(s.audioLangs);
         }) || AUDIO_LANGS[0]).label;
-        body.appendChild(row3(t("Áudio preferido (filmes e séries)"), available() && s.playerEngine !== "html5" ? t("Original mantém o idioma real do filme (coreano, japonês, inglês...)") : t("Precisa do servidor do PC para ler as faixas"), t(audName), function () {
+        body.appendChild(row3(t("Áudio preferido (filmes e séries)"), t("Original mantém o idioma real do filme (coreano, japonês, inglês...)"), t(audName), function () {
           return menu(t("Áudio preferido (filmes e séries)"), AUDIO_LANGS.map(function (x) {
             return {
               label: t(x.label),
@@ -36962,16 +37016,6 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
           }) || UN[1];
           choose(t("Contagem regressiva"), t("Quanto tempo o aviso do próximo episódio espera"), UN, "upNextSeconds", unCur.id, unCur.label);
         }
-        if (!isAndroid()) choose(t("Player de vídeo"), t("O player da Samsung troca a faixa de áudio; o do navegador é o antigo"), [{
-          id: "auto",
-          label: available() ? t("Samsung (AVPlay)") : t("Samsung (AVPlay) · indisponível nesta TV")
-        }, {
-          id: "html5",
-          label: t("Navegador (HTML5)")
-        }], "playerEngine", s.playerEngine === "html5" ? "html5" : "auto", s.playerEngine === "html5" ? t("Navegador (HTML5)") : available() ? t("Samsung (AVPlay)") : t("Samsung (AVPlay) · indisponível nesta TV"));
-        if (s.playerEngine !== "html5" && !available() && !isAndroid()) body.appendChild(h("div.hint.warn-hint", {
-          text: t("O player da Samsung (AVPlay) não carregou nesta TV, então o app usa o do navegador e não consegue trocar o áudio. Feche o app e abra de novo pelo TizenBrew; se continuar, avise.")
-        }));
         var CACHE_OPTS = [{
           id: -1,
           label: t("Automático · direto primeiro")
@@ -37673,7 +37717,7 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
     }
     function renderDays() {
       clear(days);
-      var _loop16 = function _loop16() {
+      var _loop17 = function _loop17() {
         var off = o;
         var d = dayStart(off);
         days.appendChild(h("div.chip", {
@@ -37689,7 +37733,7 @@ function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == 
         }));
       };
       for (var o = -1; o <= 6; o++) {
-        _loop16();
+        _loop17();
       }
       days.__last = days.children[current3 + 1];
     }

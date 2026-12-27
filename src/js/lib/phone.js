@@ -1,12 +1,13 @@
-// Phone remote, TV side. The TizenBrew service (service/remote-service.js) serves the remote page
+// Phone remote, TV side. The webOS service (service/remote-service.js) serves the remote page
 // to phones at http://<TV IP>:8095; here the app long-polls it and replays what the phone sends
 // as remote-control keys, so every screen works without knowing about the phone.
 import qrcode from 'qrcode-generator';
+import { luna } from './luna.js';
 import { toast } from '../ui.js';
 import { t } from './i18n.js';
 
 export const PORT = 8095;
-// The TizenBrew service on this TV fetches the skip-time APIs for us (they block the app's origin).
+// The webOS service on this TV fetches the skip-time APIs for us (they block the app's origin).
 export function fetchUrl(url) {
   return 'http://127.0.0.1:' + PORT + '/api/fetch?url=' + encodeURIComponent(url);
 }
@@ -113,7 +114,11 @@ export function onSearch(fn) {
 }
 
 function handle(ev) {
-  if (ev.type === 'key') fireKey(ev.code);
+  if (ev.type === 'volume') {
+    const method = ev.action === 'up' ? 'volumeUp' : ev.action === 'down' ? 'volumeDown' : 'setMuted';
+    const params = method === 'setMuted' ? { muted: ev.action === 'mute' } : {};
+    luna('luna://com.webos.audio', method, params).catch(() => toast(t('Volume indisponível nesta TV')));
+  } else if (ev.type === 'key') fireKey(ev.code);
   else if (ev.type === 'text') typeText(ev.text, ev.submit);
   else if (ev.type === 'search' && searchHandler && ev.text) searchHandler(ev.text);
   else if (ev.type === 'seek' && seekHandler) seekHandler(ev.to);
@@ -128,39 +133,42 @@ function poll(wait) {
     request(BASE + '/api/events?since=' + last, 35000)
       .then((r) => {
         if (r) {
+          if (!svcVersion) request(BASE + '/api/info', 3000).then(applyInfo).catch(() => {});
           (r.events || []).forEach(handle);
           last = r.last || last;
         }
         poll(0);
       })
-      .catch(() => poll(Math.min((wait || 2000) * 2, 60000)));
+      .catch(() => {
+        if (serviceBridge && serviceBridge.cancel) serviceBridge.cancel();
+        serviceBridge = null;
+        svcVersion = 0;
+        startService();
+        poll(Math.min((wait || 2000) * 2, 60000));
+      });
   }, wait);
 }
 
-// TizenBrew starts the service once, when it opens the app; if that failed (download error,
-// crash) it stays off. TizenBrew's own channel on the TV can start it again: returns true if asked.
+// Keep the bridge reachable for the lifetime of the subscription.
+let serviceBridge = null;
 function startService() {
-  // Installed app (.wgt): start its own background service again.
+  if (serviceBridge) return true;
+  if (typeof window.PalmServiceBridge !== 'function') return false;
   try {
-    if (window.tizen && window.tizen.application && !/^https?:/.test(location.protocol)) {
-      const pkg = window.tizen.application.getCurrentApplication().appInfo.packageId;
-      window.tizen.application.launchAppControl(new window.tizen.ApplicationControl('http://tizen.org/appcontrol/operation/service'), pkg + '.Service', () => {}, () => {});
-      return true;
-    }
-  } catch (e) {
-    /* not an installed app */
-  }
-  const m = location.pathname.match(/\/module\/([^/]+)\//);
-  if (!m || typeof WebSocket === 'undefined') return false;
-  try {
-    const ws = new WebSocket('ws://127.0.0.1:8081');
-    ws.onopen = () => {
-      ws.send(JSON.stringify({ type: 6, payload: { fullName: decodeURIComponent(m[1]), serviceFile: 'dist/remote-service.js' } }));
-      setTimeout(() => ws.close(), 1000);
+    const bridge = new window.PalmServiceBridge();
+    serviceBridge = bridge;
+    bridge.onservicecallback = (raw) => {
+      try {
+        const response = JSON.parse(raw);
+        if (!response.returnValue) serviceBridge = null;
+      } catch (e) {
+        serviceBridge = null;
+      }
     };
-    ws.onerror = () => {};
+    bridge.call('luna://com.stremio.sevenm.service/connect', JSON.stringify({ subscribe: true }));
     return true;
   } catch (e) {
+    serviceBridge = null;
     return false;
   }
 }
@@ -180,34 +188,15 @@ function applyInfo(r) {
 export function start() {
   if (started) return;
   started = true;
-  // Skip whatever was pressed before the app opened.
-  request(BASE + '/api/info', 3000)
-    .then((r) => {
-      applyInfo(r);
-      // An old copy keeps running after an app update: ask it to quit (newer ones can), then start the new one.
-      if (svcVersion < 20) {
-        request(BASE + '/api/exit', 3000).then(
-          () =>
-            setTimeout(() => {
-              startService();
-              setTimeout(() => request(BASE + '/api/info', 4000).then(applyInfo).catch(() => {}), 5000);
-            }, 1500),
-          () => {}
-        );
-      }
-    })
-    .catch(() => {
-      // TizenBrew may still be starting it: only step in if it's still off after 15 s.
-      setTimeout(() => {
-        request(BASE + '/api/info', 4000)
-          .then(applyInfo)
-          .catch(() => {
-            startService();
-            setTimeout(() => request(BASE + '/api/info', 4000).then(applyInfo).catch(() => {}), 5000);
-          });
-      }, 15000);
-    })
-    .then(() => poll(0));
+  startService();
+  window.addEventListener('pagehide', () => {
+    if (serviceBridge && serviceBridge.cancel) serviceBridge.cancel();
+    serviceBridge = null;
+  });
+  window.addEventListener('pageshow', startService);
+  setTimeout(() => {
+    request(BASE + '/api/info', 4000).then(applyInfo).catch(() => {}).then(() => poll(0));
+  }, 500);
 }
 
 // { ip, port, pin, url } for Settings, or null when the service isn't running (after one restart try).

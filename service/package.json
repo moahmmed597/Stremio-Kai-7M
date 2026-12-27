@@ -1,0 +1,6 @@
+{
+  "name": "com.stremio.sevenm.service",
+  "version": "1.0.0",
+  "main": "remote-service.js",
+  "private": true
+}

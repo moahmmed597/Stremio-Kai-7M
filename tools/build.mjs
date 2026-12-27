@@ -6,6 +6,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const fontRoot = path.dirname(fileURLToPath(import.meta.resolve('@fontsource/montserrat/package.json')));
 const src = path.join(root, 'src');
 const dist = path.join(root, 'dist');
 const watch = process.argv.includes('--watch');
@@ -62,7 +63,7 @@ async function emit(result) {
   fs.mkdirSync(dist, { recursive: true });
   copyDir(path.join(src, 'static'), dist);
   fs.copyFileSync(path.join(root, 'appinfo.json'), path.join(dist, 'appinfo.json'));
-  const fonts = path.join(root, 'node_modules', '@fontsource', 'montserrat', 'files');
+  const fonts = path.join(fontRoot, 'files');
   fs.mkdirSync(path.join(dist, 'fonts'), { recursive: true });
   for (const w of [400, 600, 700, 800]) {
     for (const sub of ['latin', 'latin-ext']) {
@@ -73,7 +74,7 @@ async function emit(result) {
     }
   }
   // Nata Sans: fonte de legenda do Kai (mpv.conf: sub-font='Nata Sans', sub-bold=yes).
-  const nata = path.join(root, 'node_modules', '@fontsource', 'nata-sans', 'files');
+  const nata = path.join(fontRoot, '..', 'nata-sans', 'files');
   for (const w of [500, 700]) {
     for (const sub of ['latin', 'latin-ext']) {
       for (const ext of ['woff2', 'woff']) {

@@ -81,7 +81,7 @@ export function applyNative(mediaId, s) {
     setSubtitlePosition: { position: find(POSITIONS, s.subtitlePosition).webos },
     setSubtitleBackgroundColor: { bgColor: 'black' },
     setSubtitleBackgroundOpacity: { bgOpacity: box ? 190 : 0 },
-    setSubtitleCharacterOpacity: { charOpacity: 255 },
+    setSubtitleCharacterOpacity: { charOpacity: Math.round((s.subtitleOpacity || 100) * 255 / 100) },
   };
   Object.keys(calls).forEach((m) => {
     luna('luna://com.webos.media', m, Object.assign({ mediaId: mediaId }, calls[m])).catch(() => {});

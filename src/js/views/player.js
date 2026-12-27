@@ -2,7 +2,7 @@
 import { h, clear, loadVisibleImages } from '../lib/dom.js';
 import * as nav from '../lib/nav.js';
 import { KEY } from '../lib/nav.js';
-import { luna, hasLuna, closeHeavyBackgroundApps } from '../lib/luna.js';
+import { luna, hasLuna } from '../lib/luna.js';
 import { timingMenu, styleMenu, releaseInfo, delayLabel } from '../lib/subtitleTools.js';
 import * as subs from '../lib/subs.js';
 import * as substyle from '../lib/substyle.js';
@@ -287,7 +287,7 @@ function PlayerView(opts) {
     stopCache();
     const limit = cacheLimitMB();
     // Automatic: direct AVPlay first. Only use a local cache after a failed open.
-    if (limit === -1 && videoEl.isAVPlay && !retryDirect) return rawUrl;
+    if (limit === -1 && !retryDirect) return rawUrl;
     const mb = limit === -1 ? 512 : limit;
     const useUsb = store.settings().cacheUseUsb === false ? '0' : '1';
     if (!viaServer && !isLive && !cacheFallbackDone && mb > 0 && phone.serviceVersion() >= 10 && /^https?:\/\//i.test(rawUrl) && !/\.(m3u8|mpd)([?#]|$)/i.test(rawUrl)) {
@@ -430,6 +430,7 @@ function PlayerView(opts) {
     embedded = null;
     tracksPromise = null;
     addonSubs = null;
+    disableEmbeddedSubs();
     renderer.clear();
     renderer.setOffset(0);
     currentCues = null;
@@ -571,13 +572,14 @@ function PlayerView(opts) {
     const primarySubs = (store.settings().subtitleLangs || []).map((x) => String(x).toLowerCase());
     const prefSubs = (mem.sub ? [mem.sub] : []).concat(primarySubs);
     const prefAudio = mem.audio ? [mem.audio] : preferredAudioLangs();
-    const avList = videoEl.isAVPlay ? videoEl.audioTrackList().map((x) => ({ lang: detectLang(x.language, x.label) })) : [];
+    const nativeAudio = videoEl.isAVPlay ? videoEl.audioTrackList() : Array.from(videoEl.audioTracks || []);
+    const avList = nativeAudio.map(x => ({ lang: detectLang(x.language, x.label) }));
     const audioList = avList.length > 1 ? avList : embedded ? embedded.audio.map((x) => ({ lang: detectLang(x.lang, x.label) })) : [];
     if (!autoDone.audio && prefAudio.length && audioList.length > 1) {
       autoDone.audio = true;
       const want = prefAudio.map(lang2);
       // The track playing now (AVPlay marks it), else the file's first one.
-      const avNow = videoEl.isAVPlay ? videoEl.audioTrackList().findIndex((x) => x.enabled) : 0;
+      const avNow = nativeAudio.findIndex(x => x.enabled);
       const nowIdx = avNow >= 0 ? avNow : 0;
       const already = audioList[nowIdx] && want.indexOf(lang2(audioList[nowIdx].lang)) >= 0;
       if (!already) {
@@ -598,7 +600,17 @@ function PlayerView(opts) {
         }
       }
     }
-    if (videoEl.isAVPlay) {
+    if (!videoEl.isAVPlay) {
+      const tracks = webTextTracks();
+      for (const code of prefSubs) {
+        const match = tracks.find(tr => lang2(detectLang(tr.language, tr.label)) === lang2(code));
+        if (match) {
+          autoDone.sub = true;
+          selectWebText(match);
+          return;
+        }
+      }
+    } else {
       const avText = videoEl.textTrackList();
       for (let p = 0; p < prefSubs.length; p++) {
         const target = lang2(prefSubs[p]);
@@ -618,14 +630,15 @@ function PlayerView(opts) {
   // Áudio preferido configurado: lê as faixas uma vez, 20s depois de o vídeo começar.
   function scheduleAudioPick() {
     // AVPlay knows both audio & embedded subtitle tracks itself once playing: always run autoPick once.
-    if (videoEl.isAVPlay) {
-      setTimeout(() => alive && hasPlayed && autoPick(), 1500);
-      return;
-    }
+    const source = stream;
+    setTimeout(() => {
+      if (alive && hasPlayed && source === stream) autoPick();
+    }, 1500);
+    if (videoEl.isAVPlay || (videoEl.audioTracks && videoEl.audioTracks.length)) return;
     if (!preferredAudioLangs().length && !rememberedTracks().audio) return;
     if (!server.isAvailable()) return;
     setTimeout(() => {
-      if (alive && hasPlayed) loadEmbeddedTracks().then(() => autoPick());
+      if (alive && hasPlayed && source === stream) loadEmbeddedTracks().then(() => alive && source === stream && autoPick());
     }, 20000);
   }
 
@@ -1083,7 +1096,7 @@ function PlayerView(opts) {
     const err = videoEl.error;
     log.warn('Erro de vídeo', err && err.code, err && err.message, mediaUrl);
     if (!alive) return;
-    if (videoEl.isAVPlay && !hasPlayed && !cacheSid && mediaUrl && !cacheFallbackDone && cacheLimitMB() === -1) {
+    if (!hasPlayed && !cacheSid && mediaUrl && !cacheFallbackDone && cacheLimitMB() === -1) {
       const retryUrl = makePlayUrl(mediaUrl, true);
       if (cacheSid) {
         cacheFallbackDone = true;
@@ -1319,7 +1332,6 @@ function PlayerView(opts) {
   // Memória: fecha apps pesados que o webOS deixa em segundo plano (ex.: Netflix ~80 MB)
   // e pede para a tela inicial soltar as fileiras enquanto o vídeo toca.
   function freeBackgroundMemory() {
-    closeHeavyBackgroundApps().then((closed) => closed.length && log.info('Apps fechados em segundo plano: ' + closed.join(', ')));
     const home = router.tabView('home');
     if (home && home.freeMemory) home.freeMemory();
   }
@@ -1540,7 +1552,7 @@ function PlayerView(opts) {
   let copyBroken = false;
   let copyWant = 0;
   function copyOn() {
-    return !(videoEl.isAVPlay && cacheLimitMB() === -1) && store.settings().seekPreviewCopy === true && !copyBroken && !!mediaUrl;
+    return videoEl.videoHeight < 2000 && store.settings().seekPreviewCopy === true && !copyBroken && !!mediaUrl;
   }
   function showCopy(sec, pct) {
     clearTimeout(copyFree);
@@ -1637,7 +1649,7 @@ function PlayerView(opts) {
   frameView.height = 180;
   frameView.className = 'seek-frame';
   function grabFrame() {
-    if (framesBroken || videoEl.isAVPlay || isLive || videoEl.paused || seekTarget !== null) return;
+    if (framesBroken || videoEl.videoHeight >= 2000 || videoEl.isAVPlay || isLive || videoEl.paused || seekTarget !== null) return;
     if (framesFor !== video) {
       frames = {};
       frameCount = 0;
@@ -1901,7 +1913,7 @@ function PlayerView(opts) {
 
   // ---------- Faixas ----------
   function mediaId() {
-    const id = String(videoEl.mediaId || '').trim();
+    const id = String(videoEl.mediaId || videoEl.mediaID || '').trim();
     return id && id !== '<invalid mediaId>' ? id : null;
   }
 
@@ -1926,7 +1938,7 @@ function PlayerView(opts) {
       return;
     }
     const id = mediaId();
-    if (!id || !hasLuna()) return toast(avvideo.available() ? t('Troca de áudio indisponível agora.') : t('Para trocar o áudio, o app precisa do player da Samsung (AVPlay), que não carregou. Veja Ajustes → Reprodução.'), 6000);
+    if (!id || !hasLuna()) return toast(t('Troca de áudio indisponível agora.'), 6000);
     luna('luna://com.webos.media', 'selectTrack', { mediaId: id, type: 'audio', index: index })
       .then(() => (currentAudio = index))
       .catch((e) => toast(t('Falha ao trocar áudio: {msg}', { msg: e.message })));
@@ -1936,6 +1948,11 @@ function PlayerView(opts) {
   let nativeOffDone = false;
   function nativeSubsOff() {
     const id = mediaId();
+    if (currentSub.kind !== 'webtext' && videoEl.textTracks && videoEl.textTracks.length) {
+      webTextTracks().forEach(track => {
+        if (track.mode !== 'disabled') track.mode = 'disabled';
+      });
+    }
     if (!id || !hasLuna()) return;
     nativeOffDone = true;
     luna('luna://com.webos.media', 'setSubtitleEnable', { mediaId: id, enable: false }).catch(() => {});
@@ -1945,6 +1962,7 @@ function PlayerView(opts) {
   // de 10s) e o app desenha no estilo Kai, sem os códigos ASS crus ({\an8}) do player da TV.
   // Com o torrent ainda baixando, não extrai: o ffmpeg leria o arquivo e roubaria a prioridade do download.
   function selectEmbeddedSub(index) {
+    disableEmbeddedSubs();
     renderer.clear();
     server.streamProgress(mediaUrl).then((p) => {
       if (!alive) return;
@@ -2070,7 +2088,34 @@ function PlayerView(opts) {
     if (!videoEl.selectText(index)) toast(t('Não foi possível ligar esta legenda.'));
   }
 
+  function webTextTracks() {
+    return Array.from(videoEl.textTracks || []).filter(tr => tr.kind === 'subtitles' || tr.kind === 'captions');
+  }
+
+  function selectWebText(track) {
+    disableEmbeddedSubs();
+    renderer.clear();
+    renderer.setOffset(0);
+    currentSub = { kind: 'webtext', track };
+    const draw = () => {
+      if (!alive || currentSub.track !== track) return;
+      const cues = Array.from(track.activeCues || []).map(cue => ({
+        start: cue.startTime, end: cue.endTime, text: subs.sanitize(cue.text),
+      }));
+      renderer.set(cues);
+      renderer.update(videoEl.currentTime);
+    };
+    webTextTracks().forEach(item => { if (item !== track) item.mode = 'disabled'; });
+    track.mode = 'hidden';
+    track.oncuechange = draw;
+    draw();
+  }
+
   function disableEmbeddedSubs() {
+    if (currentSub.kind === 'webtext') {
+      currentSub.track.oncuechange = null;
+      currentSub.track.mode = 'disabled';
+    }
     if (videoEl.isAVPlay && currentSub.kind === 'avtext') videoEl.disableText();
     const id = mediaId();
     if (id && hasLuna() && currentSub.kind === 'embedded' && !currentSub.extracted) {
@@ -2126,13 +2171,13 @@ function PlayerView(opts) {
   }
 
   function audioMenu() {
-    if (videoEl.isAVPlay && videoEl.audioTrackList().length) return openAudioMenu();
+    if (videoEl.audioTracks && videoEl.audioTracks.length) return openAudioMenu();
     withTracks(openAudioMenu);
   }
 
   function audioName(i) {
     const av = videoEl.isAVPlay ? videoEl.audioTrackList() : [];
-    const tr = av[i] || (embedded && embedded.audio[i]);
+    const tr = av[i] || (videoEl.audioTracks && videoEl.audioTracks[i]) || (embedded && embedded.audio[i]);
     return tr ? trackName(tr.language || tr.lang, tr.label, i) : '#' + (i + 1);
   }
 
@@ -2205,6 +2250,7 @@ function PlayerView(opts) {
   }
 
   function subsMenu() {
+    if (webTextTracks().length) return openSubsMenu(false);
     withTracks(() => openSubsMenu(false));
   }
 
@@ -2248,7 +2294,22 @@ function PlayerView(opts) {
         checked: isCur,
       });
     });
-    if (!avText.length && embedded && embedded.subs.length) {
+    const webTracks = webTextTracks();
+    webTracks.forEach((track, index) => {
+      const lang = detectLang(track.language, track.label);
+      const active = currentSub.track === track;
+      if (!langAllowed(lang, active)) {
+        hiddenCount++;
+        return;
+      }
+      opts2.push({
+        label: trackName(lang, track.label, index),
+        sub: t('Embutida no arquivo'),
+        value: { kind: 'webtext', track, lang },
+        checked: active,
+      });
+    });
+    if (!webTracks.length && !avText.length && embedded && embedded.subs.length) {
       embedded.subs.forEach((tr, i) => {
         if (/PGS|VOBSUB|DVD/i.test(tr.codec || '')) return;
         const detected = detectLang(tr.lang, tr.label);
@@ -2345,6 +2406,11 @@ function PlayerView(opts) {
           return;
         }
         if (v.kind === 'all') return openSubsMenu(true);
+        if (v.kind === 'webtext') {
+          autoDone.sub = true;
+          rememberTrack('sub', v.lang);
+          return selectWebText(v.track);
+        }
         if (v.kind === 'off' || v.kind === 'embedded' || v.kind === 'avtext') autoDone.sub = true;
         if (v.kind === 'off') rememberTrack('sub', 'off');
         else if (v.kind === 'embedded') rememberTrack('sub', embedded.subs[v.index] && embedded.subs[v.index].lang);
@@ -2681,7 +2747,7 @@ function PlayerView(opts) {
           renderer.update(videoEl.currentTime);
           checkSkip();
           updateClock();
-          if (!nativeOffDone && !(currentSub.kind === 'embedded' && !currentSub.extracted)) nativeSubsOff();
+          if (!nativeOffDone && currentSub.kind !== 'webtext' && !(currentSub.kind === 'embedded' && !currentSub.extracted)) nativeSubsOff();
           if (currentSub.extracted) ensureSegments();
         }, 250);
         saveTimer = setInterval(() => {
